@@ -1,5 +1,54 @@
 [
   {
+    "title": "Nine Sols",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Nine_Sols.avif",
+    "tags": [
+      "PPSA25414",
+      "v01.600",
+      "JPN",
+      "4.xx BackPort"
+    ],
+    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiRm12c0tDOFZFOW5aWE1JR0R4SCs3OWVTbVFOLzdYYmFqNGtZS1JzamdQYmxCUldqQkR2dUtmaXQ0OU5GR215VTJhWmFYZmpTcEVUTThOcXN2ek9sb3JzR3hVS2V1dmJsdmliTzdRMmMzQT09IiwiaSI6InFlSkhKayt3SURaa21XeksiLCJuIjoiRGF0YSJ9",
+    "dump_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiem1HMlMreVZVRk93VC84WE90NFAyajlLZXY2eE02d1VOeEd4SURWUGlsL3ZJTEdYdmNKKzRzZ1dyT3picWRQWTFEd05KZFVXK2kvMGJXejVNc3RpQWhKZVdOWWFzVjNOTWYxQlBFL3N5SU09IiwiaSI6Iml6aHIvY1RwR2szQVI4SFUiLCJuIjoiRmlsZUsifQ==",
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiM3ZZUVZCdzBPQ3gyRmxrNHE2MHpQaU9aNjZCcVFNNDJEd3kyMGtkSlhkRjJnMUNUc1pERDJUSGd2VTIxMmY5SFM2dDlGYWtIZTFWdUtsb3owd2dGQ1ZmUG9lb3ZvUHBUNnZDbmtiNjQiLCJpIjoiMGFvK0laRXY2clgyUkVIZSIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiMGV6aEN0L1RuaHVtcWVkYTRONGRoNFlCb3RIU1lvNE1yUU5lajRadlhDTTN0Z0tTczVvS1B5RlVTd2R3aG5qUSs1OE9MU2U1YUNsRkdKM1NwSXREWkJDZE1heXUzZUUzQzhSeHFtRGxtZ2s9IiwiaSI6IjZZNW9lUGFjeXJIL281b2oiLCJuIjoiVmlraSJ9",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoibXpOWkU1WXlaYXBhRFZWa3hnUXhTc2tXVXorcmZXQS9PSkhwMjBVZUxtU2V0aDdHOHM1Rm0vZ3FhWDlnZGtDeS9mbHRkUk11LzQ1THUvRXpDS05ZMmsreGZWeWhwLzJJNDJoQURLNXkiLCJpIjoiWGNzTFFwMWdQUnJQQkluUSIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiM2EvdXNKMWJNRnYrMUp3OTdvdHRRU0V3eGxyeUF6ZVVkUzhoekg0bkJ5SU9hcWtxVWxtQTVRbGFsbzRoNDlwZDRjYXJxMG1tMG9KaHgrUTBuTEViWXNWbWJxNUJLVVdadlhvd3IrblA5a3c9IiwiaSI6InVyNSs0TW5qZVBVWTFyTSsiLCJuIjoiVmlraSJ9",
+    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiUzIwWnd5Ni9EeC9IQ2QvcGJCZi9DekRKZGR4L2I2MXR0Q2dCRlF4RDR6WnJzbTAwSGdUNFFDN3VzNUhuK20yVGk1NzJpcktOUkVHbXpvVkl5d09sZk80YmMxanR3ZTVQbFVaWm5Qb1RNUT09IiwiaSI6ImYyUUxXZlAvY3Y3cXZoeHEiLCJuIjoiRGF0YSJ9",
+    "fpkg_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiZkRRdzFGc2dOMTVSMGF0VUovcXJubWRLU0hleUF2TXpLQzVhcmw1V2JxTmJLaXd3OU1ndHk2NC9YRFdJRWk2UzZxMDI4bm9JR3EvTGdiWTlYUGVsQ1luZUhVdG9QcmVyLy9nbnN0OTllTkE9IiwiaSI6IllnMWJoa1pSaW01Q09Nc2UiLCJuIjoiRmlsZUsifQ==",
+	"credits_files": "Niall",
+	"credits_backport": "DecKerr97 GUI",
+    "how_to_play": "FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 9.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+    "apr_emu": "on",
+	"fpkg_size": "3GB",
+    "size": "28GB"
+  },
+  {
+    "title": "Grounded Fully Yoked Edition",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Grounded.avif",
+    "tags": [
+      "PPSA17008",
+      "v02.000.018",
+      "EUR",
+	  "DLCs Merged",
+      "4.xx BackPort"
+    ],
+    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiejdFZ1E3a1ZHUFZhL1JjdWpodmgybXVKVzNxaXBrdGNZKzk0UWpqazh1eWgzN2hwUklrbnJSV1UzbUdhYnFVT29iSlJSbXpGQ2ZOWVYyRlZHYWpFTHp6ZVZXcDBDZm5VVHFXbW16NE1ndz09IiwiaSI6ImhtVHpvckpBNUl3Vjl4YkYiLCJuIjoiRGF0YSJ9",
+    "dump_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiVmxyTmdFRytKZ05WV2Y0Z2hkTnZhRW15aVJxNEcwKzZJck1IeTVUeVBkVEFqVnpZSzhqcEVWMGlsWUtvNWRRL2hlbThJWkZteVhmWjBhdDMzdGVtUUczKzhBVFFsUzZWMEZyV1Y5bzdtbnc9IiwiaSI6InpEaFB0SitLLy9VUmZrSm4iLCJuIjoiRmlsZUsifQ==",
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiUEl3K0dWbzB4eERPb0hkajJHOGMzSWR3cDQwOElsYWlDOG1xQXI4ek53a3pJVjZpUVZIOFQ1NVVOUDBJK25mcGkwN2o1ZzV4a2ZPT3QzQkw4dXd5MENXZXBWQUxSQTdXeWFLdFAxZDYiLCJpIjoiMU9IakxOTWE5SSs5Zjh0NiIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiVUFkdjdVNWxDdHY0LzRPcnBWazIxbDJ0cHBpa01mY2hETmxGeFYxbndaa2tOTElLZ1NDdTJpOEVTY3p2UWNLOXJraDVaZkxYWXdOdnYxd05vNmlSRjRrVTJRSGc3bFE0aDZwSDVYRVFYb2s9IiwiaSI6IjhoRS9RektxNlpSb3RudnUiLCJuIjoiVmlraSJ9",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoib1JzRzJXa1dpQmc0YWRuVHFFTGxuZTZFeXNoUFRqSVFlR2dva296bUFYall6U3k3R2ErZldhTHhZaFFBR3BjNTFQeHlJdHMrd28yY3dybU1SOFBhc1pmaVgyNHdXUGp3b0pIMjhhaWYiLCJpIjoibWpnVmVieEZ2UUlDQkdWMiIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiV2YwL0VNUW5LMWxBWG9SRTgyenVSS1pFZEJEenE3d2twQXpURkU2dW1iM0htVHptT2t2alFWcDcveFRxSGxBTDNNMXYzMkFqUXlyam9PaThrclA3c2NEa1JsTW1yb0xRNDBlZlByZXQvdEE9IiwiaSI6IndKVFFFUjV5MmduNGxoOEciLCJuIjoiVmlraSJ9",
+    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiL0pqcEZjRVl1K2tVWEl6dlhBYi8xazl3enNDUlJGblJMWU5LWk1XS2dSL2lVdXVUcTFxZjJkKzNRNGdSbVI2YWErMFZGOGlzSWJKR2ZjeXplclRWWTlaRXM0N3IySDZxT0JMQWFBSTFNUT09IiwiaSI6IlFLcG9DY1NiaVgwWEp1U3oiLCJuIjoiRGF0YSJ9",
+    "fpkg_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiNk40TzE2em9pSzlCZ1VlL1pKaGRhQlVlWis2OUxkR2srL1RMTU4xdThIYUVUYXJEVHJhTk9EdHAveUlyM3pQZHhsL1lCZFJPZ0NOQmF1VzdTUTlxbUdLclFuNnNiY3Iwcld1NUlvNkplc2c9IiwiaSI6ImtkYVFidTRnS0VFMXdoNWgiLCJuIjoiRmlsZUsifQ==",
+	"credits_files": "Barquillo",
+	"credits_backport": "DecKerr97 GUI",
+    "how_to_play": "FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 9.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+    "apr_emu": "on",
+	"fpkg_size": "9GB",
+    "size": "23GB"
+  },
+  {
     "title": "Monster Hunter Rise + Sunbreak Deluxe",
     "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Monster_Hunter_Rise_Sunbreak_Deluxe.avif",
     "tags": [
