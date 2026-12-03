@@ -1,7 +1,63 @@
 [
   {
+    "title": "DRAGON BALL XENOVERSE 2 Special Edition",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/DRAGON_BALL_XENOVERSE_2_SE.avif",
+    "tags": [
+      "PPSA08586",
+      "v01.006",
+      "EUR",
+	  "DLCs Merged",
+      "4.xx BackPort"
+    ],
+    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoic04vanFINGlCOXRkd2pteFQ5L0V3bnoxTURLL3hhLy9MVTJyd1UzVS9IRXc0bnF5bXRWQ0UwYWFPRkdnQkZnRkltaFBscVUzTVpNTUtGbk82MjJ4anB6ejJJWi92SEk4Sld2LzFhUnpSUT09IiwiaSI6IjBWSGdBWW5hZWwrcldkU0UiLCJuIjoiRGF0YSJ9",
+    "dump_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiOHM4RHdNK3hYeEhoTlo4dXFwSnFsWkxzWUg5QzFtSnhyeWhNcEpIemtmWHZteGNKaHVYUzc5L2Z0MHdEeWllNUM5UWFWd0ZVVmQvMkI0dWw2d01HYjFMT3JwbHIyVVB5M1JnQkM0RXo2b2s9IiwiaSI6IlEzK05CTnVxWHJpejhrWWoiLCJuIjoiRmlsZUsifQ==",
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoidVI3MzFiVVBXN0djbHlrMU5kbURhNldJNG16ODdDT2o5T3VkVFlhOUJhQUt6Y2twVFpTTTQ0NkE1TGlWa2JQK2JpSE9JWmdWYytudjkzbnY1WEJlV1h1MGJKU0lSRlFWb2hCZkJnaG4iLCJpIjoiTjJFVjllakNwUXJVQkhXSCIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoia1EzeXM1OWJ5S2ZBbnc1YlI0UFlkK1VWbzdiUnJxenA2NkthMVArdXBMS1hCd1ovQWlMOWo5RWR4L2cwc2tjN2lBb3JBa1BLVFJxZnZwZkZxU0NnZ0pYTGsvR0hEcDhQY2N6cXdhbTZqQ3c9IiwiaSI6IjBoWC9uK1N5Q1ZhYW5sL0ciLCJuIjoiVmlraSJ9",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiQ05JQk5hSWFVMDg3bVdHRkdjb2thKzlLTGZTVGtaNkg3elhYVS8rRVJtNFRwejNleEp4elVtUElqRzBscTBkZkVRekloNTVMOVZONDdaM25VM2M4VkdidlhsNHZvZUtTZG1XbHpoNVUiLCJpIjoiQ3pwQWNPSTRNNlhYNHk2MyIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoid1FmM09VOU1lTFF5akN4a3NHM2RGTDNQbmF5SnJUTlVTSzVYbjEyQWFTa2JUL1g1NG5jd2pHMWtBRDB4M1VSdStIekRjd3Y5d1d0RTVDQlR5QUtXdnBiV2FVWWprYVpsT2VNY3h0bS8rZHM9IiwiaSI6Iml1VVJBVzBYd1lBc1ZwYzgiLCJuIjoiVmlraSJ9",
+    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiR2UxeUFCaXByaGIzWER1Tnhkbm1CVlVlOS80TGMxdjdSSlY1b0VVQ3NQZXByRjVqRjhuTHNJTlVoVVZ5MGxuQk9DdWIvcXRzQW0yYmNSeHE5dkxXbUxkNElLY0hJSXdJYzc0RktGZHhYdz09IiwiaSI6IlROTXZteTdmS3IvSXlibHQiLCJuIjoiRGF0YSJ9",
+    "fpkg_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiOGdyRHdJZnBodlppU3VyM2VkQ2FqWWUxK3BoWi9uQ3NaZ2t4S1kxeU00NVRmeHdrWXVWTmk5VGNpZHpZV3ZCb0RGcGxpMTFySlI0enAyT1lZNXFhQS9lRktnd21WR1JvUVloaVdIdFk0V289IiwiaSI6ImJvY2RvcGtWR2lQOFlpUkYiLCJuIjoiRmlsZUsifQ==",
+    "credits_files": "god_d_usopp8126",
+    "credits_dlc": "DecKerr97 & scbae80",
+    "how_to_play": "FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 7.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated & Original Files PKG included.",
+    "apr_emu": "on",
+    "popular": "on",
+	"fpkg_size": "35GB",
+    "size": "39GB"
+  },
+  {
+    "title": "Max Payne 3 Complete Edition RePrescribed",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Max_Payne_3_RePrescribed.webp",
+    "tags": [
+      "PPSA95454",
+      "v01.005",
+      "USA",
+	  "DLCs Merged",
+      "4.xx and beyond"
+    ],
+    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiS0w5MVl6YWVyZ3EvRXBUNHJNejVlN0xraW44U1NpZU1uemRPblFYN2lScWhra0FFMjBYREJGRzFrWTBTZnB0VUErL01zazYvUDZRTlRiTzk3MWJqak92c0Q2dVNOME00YkptUFpGZjZjQT09IiwiaSI6IjR2ZVp1T0F5QkZUenVhK3IiLCJuIjoiRGF0YSJ9",
+    "dump_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiM3BtQ3hPTThzUUlKMkI4V2xFR21DcDU2U01xTElwMjJsd3VVU1hnb1ZqRVVIOGlTWVNEMVlDMTI4amdqYklkV0l3RCtqVkw2OW1mSGEvbnhtWFdpNEYzSEQwaVZTNXFZQkYwbC96RSt2UVk9IiwiaSI6InpJUENSZjJzNEMyYVZSVlIiLCJuIjoiRmlsZUsifQ==",
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiYUpNRXFncWpTay9XOEtNV2s1cHhJNkphZDNYSnpRdWppcFhUYkVpSTFNeUZTV05IOVhTdVpHNXpyKzNsNDZYdkVMaUNJQUFOYWQyaW5YcG5UMDJLU3k2U3dxU3VoRTVlRWtJWmVoZ1ciLCJpIjoieUphcG9uN3ZkY0JRQXVkLyIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiejBzUk02MU41d3p2Ky9TK0ZNRFhQdUl3N2JFck1iRTdheVZPSjlVYnpXT0M4Wm9ickFqUXFCazQvOHVqYXBiS25wbnVZUlFrMEdPTkFMV0FEalYvczEyTENPUHRxRzVodGgwWG80M29VRW89IiwiaSI6InF4L0NkYXQwNDRLOGVaYnciLCJuIjoiVmlraSJ9",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiOWxDR3BEdHVMSnBxZzFsdEh6dStTdEhMb2E1czZDdUJPSVFwSUpzSUtQelFMc2lHcFp2RGxwSHZHeDVPRDBwWjFqeDRLTTRaVmlDZVhNRFpLYWJCZnpCbDRsM1g2YitmeFRkWm91VzkiLCJpIjoia3Y2K01tNXdSM3V6VGh6SiIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiV2JEUjh2THFoUjZFL2dXWEU1WUZYc2J6UzkzaGdLdExqOEFadUlWRHdZQjZhanRwSitCSVI2SjhCUzdoWUVjVm11anNOazgyM092cml1U0RjRE5kb1o5TWZYeFVha3N1NzI5UXI2VW8yVnM9IiwiaSI6InpjQnlidTZNZ1dPSG4yVVoiLCJuIjoiVmlraSJ9",
+    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiTzhzaUk3ZHdxSDZYbndSVkJtWkk0Q1M3QmR4OUo2RkxMZnU5eDNkOFdCMXFlc2hyVVBXbXIwMDZoYVJRd0RhTkFJaTRmeGF3K1JlK3VGWEg0NHBkMlUwdlNDWHpRM2JtTnBBT3hwdVQ3dz09IiwiaSI6Ii84em1KUm0rK3h1S2lTNXEiLCJuIjoiRGF0YSJ9",
+    "fpkg_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiSWtEWW4vZ0xDRkhIRUZUN1l1RnJ1V2dveTdkUXFFMVVPSExzNU5sdWZ2aFFObGQxYmtSc29ybXNrUFJRQ1hMYnIxWmc5ZXlXeG1IS1pUSkh1NDgvUGk5TjdJNDlzbW1sMHFOU05ycXRick09IiwiaSI6IkY0a3gwMC9PdXhMNUpKSUkiLCJuIjoiRmlsZUsifQ==",
+    "akia_url": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoicGwzL3lIbWl5RGgzdllWM3hMQzh3L3VKSFMxOXJ0WXkwMEtjQzhGd1RKTFBVZE5CU2tVRUlwOVByQ2VVeXptR3Q0SjJraFJVbWU4SEhpZm04UFltMnJ5Z1dqNHFNTzJzcEdDZFFlVjYiLCJpIjoiTitYaWpEQ25aT0dFQjk0NCIsIm4iOiJBa2lhIn0=",
+    "viki_url": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoidDlWVG0zYTZ0WnBRL2hYSE80c2F2VU9qOU11MWZ2SlFrZERPRFRRdFU0SGFLcU1jYzhoM3ZVUFlSQlZWbHAvN3FBR0JiS0MwQ1U5UloreXYxcHFWNWxmTXFJUTh3V3RkZTJPNGU4a2Y4M1E9IiwiaSI6IkMwVW1IdVFSVWxDenNmekwiLCJuIjoiVmlraSJ9",
+    "data_url": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiaHBscW1VSjVKLzdYdjEwQWplYU5TT201bFlseGxGQlB1czVMa0VyMzhPS2lpVVEvK3ZTM3pNN0FLTE03UGdEYitYaUpvS2U4T2RuSTA2SDNwY21qUlVNaTRPU0FySlhQQm9wRXA1UGVuQT09IiwiaSI6IllDUzZZdnRmdCtqcUF4VHAiLCJuIjoiRGF0YSJ9",
+    "filek_url": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiQ3BidnM0S01TQU5lTWRtN1g3YVRuQnZ6ZG01UmpYTEQrUjEwbUJvWkZZSEhWanpWL1B4MWZzUlFNa29pdFkwZnNhZGNETDhramdiUkFDN3NJVit6c1REdUdrS1pmT0NjWjBiVDc1elNyNWc9IiwiaSI6Ink5NlE3ck1kMkg4TUZUYi8iLCJuIjoiRmlsZUsifQ==",
+    "credits_files": "ChaosTheory1075 & DecKerr97",
+    "credits_dlc": "Pippo",
+    "how_to_play": "FPKG atm is only working up to 13.60, use Dump if you are above.",
+    "apr_emu": "on",
+    "popular": "on",
+	"fpkg_size": "14GB",
+    "size": "20GB"
+  },
+  {
     "title": "WinX Club The Magic is Back",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/WinX_Club_The_Magic_is_Back.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/WinX_Club_The_Magic_is_Back.avif",
     "tags": [
       "PPSA31885",
       "v01.050",
@@ -25,7 +81,7 @@
   },
   {
     "title": "The Thaumaturge",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/The_Thaumaturge.webp",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/The_Thaumaturge.webp",
     "tags": [
       "PPSA13245",
       "v01.200",
@@ -49,7 +105,7 @@
   },
   {
     "title": "DiRT 5 Year One Edition",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/DiRT5_YOE.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/DiRT5_YOE.avif",
     "tags": [
       "PPSA01552",
       "v06.005",
@@ -74,7 +130,7 @@
   },
   {
     "title": "Grand Theft Auto IV Complete Edition (Unofficial Port)",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/GTA4.jpg",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/GTA4.jpg",
     "tags": [
       "PPSA94004",
       "v01.000",
@@ -102,7 +158,7 @@
   },
   {
     "title": "WWE 2K26 Monday Night War Edition",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/WWE2K26_MNWE.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/WWE2K26_MNWE.avif",
     "tags": [
       "PPSA34299",
       "v01.018",
@@ -129,7 +185,7 @@
   },
   {
     "title": "Port World (Unofficial Port)",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Port_World.jpg",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Port_World.jpg",
     "tags": [
       "PPSA99180",
       "v01.000",
@@ -156,7 +212,7 @@
   },
   {
     "title": "Agefield High Rock the School",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Agefield_High_Rock_the_School.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Agefield_High_Rock_the_School.avif",
     "tags": [
       "PPSA37142",
       "v01.000",
@@ -180,7 +236,7 @@
   },
   {
     "title": "MY HERO ACADEMIA Alls Justice Ultimate Edition",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/MY_HERO_ACADEMIA_Alls_Justice_UE.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/MY_HERO_ACADEMIA_Alls_Justice_UE.avif",
     "tags": [
       "PPSA26175",
       "v01.000.007",
@@ -206,7 +262,7 @@
   },
   {
     "title": "Slime Rancher 2",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Slime_Rancher_2.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Slime_Rancher_2.avif",
     "tags": [
       "PPSA20153",
       "v01.010",
@@ -230,7 +286,7 @@
   },
   {
     "title": "DOOM The Dark Ages Premium Edition",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/DOOM_The_Dark_Ages_PE.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/DOOM_The_Dark_Ages_PE.avif",
     "tags": [
       "PPSA20560",
       "v01.016",
@@ -258,7 +314,7 @@
   },
   {
     "title": "Disney Dreamlight Valley",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Disney_Dreamlight_Valley.webp",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Disney_Dreamlight_Valley.webp",
     "tags": [
       "PPSA08591",
       "v25.000",
@@ -283,7 +339,7 @@
   },
   {
     "title": "F1 Manager 2022",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/F1_Manager_2022.webp",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/F1_Manager_2022.webp",
     "tags": [
       "PPSA06139",
       "v01.013",
@@ -306,7 +362,7 @@
   },
   {
     "title": "Nine Sols",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Nine_Sols.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Nine_Sols.avif",
     "tags": [
       "PPSA25414",
       "v01.600",
@@ -330,7 +386,7 @@
   },
   {
     "title": "Grounded Fully Yoked Edition",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Grounded.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Grounded.avif",
     "tags": [
       "PPSA17008",
       "v02.000.018",
@@ -355,7 +411,7 @@
   },
   {
     "title": "Monster Hunter Rise + Sunbreak Deluxe",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Monster_Hunter_Rise_Sunbreak_Deluxe.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Monster_Hunter_Rise_Sunbreak_Deluxe.avif",
     "tags": [
       "PPSA08035",
       "v16.000.002",
@@ -382,7 +438,7 @@
   },
   {
     "title": "STALKER 2 Heart of Chornobyl Ultimate Edition",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/STALKER_2_Heart_of_Chornobyl_UE.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/STALKER_2_Heart_of_Chornobyl_UE.avif",
     "tags": [
       "PPSA28336",
       "v01.022",
@@ -409,7 +465,7 @@
   },
   {
     "title": "Shadow Gambit The Cursed Crew Complete Edition",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Shadow_Gambit_The_Cursed_Crew_CE.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Shadow_Gambit_The_Cursed_Crew_CE.avif",
     "tags": [
       "PPSA13896",
       "v01.002.004",
@@ -436,7 +492,7 @@
   },
   {
     "title": "Sherlock Holmes The Awakened Deluxe Edition",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Sherlock_Holmes_The_Awakened_DE.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Sherlock_Holmes_The_Awakened_DE.avif",
     "tags": [
       "PPSA08069",
       "v01.002",
@@ -463,7 +519,7 @@
   },
   {
     "title": "The Legend of Heroes Trails through Daybreak 2 Ultimate Edition",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/The_Legend_of_Heroes_Trails_through_Daybreak_2_UE.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/The_Legend_of_Heroes_Trails_through_Daybreak_2_UE.avif",
     "tags": [
       "PPSA24326",
       "v01.002",
@@ -489,7 +545,7 @@
   },
   {
     "title": "MudRunner American Wilds Edition",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/MudRunner_AWE.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/MudRunner_AWE.avif",
     "tags": [
       "PPSA35314",
       "v01.000",
@@ -516,7 +572,7 @@
   },
   {
     "title": "Cairn Deluxe Edition",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Cairn_DE.jpg",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Cairn_DE.jpg",
     "tags": [
       "PPSA28769",
       "v01.001.393",
@@ -542,7 +598,7 @@
   },
   {
     "title": "Five Nights at Freddys Into the Pit",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Five_Nights_at_Freddys_Into_the_Pit.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Five_Nights_at_Freddys_Into_the_Pit.avif",
     "tags": [
       "PPSA18431",
       "v02.000.001",
@@ -566,7 +622,7 @@
   },
   {
     "title": "METAL SLUG ATTACK RELOADED",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/METAL_SLUG_ATTACK_RELOADED.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/METAL_SLUG_ATTACK_RELOADED.avif",
     "tags": [
       "PPSA15476",
       "v01.001",
@@ -590,7 +646,7 @@
   },
   {
     "title": "This War of Mine Final Cut",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/This_War_of_Mine_Final_Cut.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/This_War_of_Mine_Final_Cut.avif",
     "tags": [
       "PPSA05103",
       "v01.001",
@@ -616,7 +672,7 @@
   },
   {
     "title": "The Legend of Heroes Trails through Daybreak Ultimate Edition",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/The_Legend_of_Heroes_Trails_through_Daybreak_UE.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/The_Legend_of_Heroes_Trails_through_Daybreak_UE.avif",
     "tags": [
       "PPSA18986",
       "v01.002",
@@ -642,7 +698,7 @@
   },
   {
     "title": "Ys IX Monstrum Nox Deluxe Edition",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Ys_IX_Monstrum_Nox_DE.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Ys_IX_Monstrum_Nox_DE.avif",
     "tags": [
       "PPSA07528",
       "v01.001",
@@ -669,7 +725,7 @@
   },
   {
     "title": "Laika Aged Through Blood",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Laika_Aged_Through_Blood.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Laika_Aged_Through_Blood.avif",
     "tags": [
       "PPSA17775",
       "v04.000",
@@ -693,7 +749,7 @@
   },
   {
     "title": "Teenage Mutant Ninja Turtles Shredders Revenge Ultimate Edition",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/TMNT_Shredders_Revenge_UE.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/TMNT_Shredders_Revenge_UE.avif",
     "tags": [
       "PPSA06732",
       "v01.010",
@@ -719,7 +775,7 @@
   },
   {
     "title": "Front Mission 1st Remake",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Front_Mission_1st_Remake.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Front_Mission_1st_Remake.avif",
     "tags": [
       "PPSA16439",
       "v03.001",
@@ -743,7 +799,7 @@
   },
   {
     "title": "Human Fall Flat",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Human_Fall_Flat.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Human_Fall_Flat.avif",
     "tags": [
       "PPSA02429",
       "v01.017",
@@ -793,7 +849,7 @@
   },
    {
     "title": "TCG Card Shop Simulator",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/TCG_Card_Shop_Simulator.jpg",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/TCG_Card_Shop_Simulator.jpg",
     "tags": [
       "PPSA36301",
       "v01.300",
@@ -817,7 +873,7 @@
    },
    {
     "title": "Haste",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Haste.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Haste.avif",
     "tags": [
       "PPSA30035",
       "v01.002",
@@ -841,7 +897,7 @@
    },
    {
     "title": "Kunitsu-Gami Path of the Goddess",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Kunitsu-Gami_Path_of_the_Goddess.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Kunitsu-Gami_Path_of_the_Goddess.avif",
     "tags": [
       "PPSA19577",
       "v01.410",
@@ -867,7 +923,7 @@
    },
    {
     "title": "Risk of Rain 2",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Risk_of_Rain_2.webp",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Risk_of_Rain_2.webp",
     "tags": [
       "PPSA06516",
       "v01.004.100",
@@ -894,7 +950,7 @@
    },
    {
     "title": "Goodnight Universe",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Goodnight_Universe.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Goodnight_Universe.avif",
     "tags": [
       "PPSA29727",
       "v01.002",
@@ -918,7 +974,7 @@
    },
    {
     "title": "POSTAL Brain Damaged",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/POSTAL_Brain_Damaged.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/POSTAL_Brain_Damaged.avif",
     "tags": [
       "PPSA18144",
       "v01.000.007",
@@ -942,7 +998,7 @@
    },
    {
     "title": "Dragons Dogma 2 Dark Arisen",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Dragons_Dogma_2_DA.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Dragons_Dogma_2_DA.avif",
     "tags": [
       "PPSA09663",
       "v04.000",
@@ -969,7 +1025,7 @@
    },
    {
     "title": "Mighty Goose",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Mighty_Goose.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Mighty_Goose.avif",
     "tags": [
       "PPSA03463",
       "v02.000.001",
@@ -1016,7 +1072,7 @@
    },
    {
     "title": "Forest Grove",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Forest_Grove.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Forest_Grove.avif",
     "tags": [
       "PPSA07663",
       "v01.001",
@@ -1040,7 +1096,7 @@
    },
    {
     "title": "QUBE 2 Ultimate Edition",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Q.U.B.E.2_Ultimate_Edition.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Q.U.B.E.2_Ultimate_Edition.avif",
     "tags": [
       "PPSA06246",
       "v01.000.001",
@@ -1115,7 +1171,7 @@
    },
    {
     "title": "Deadzone Rogue",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Deadzone_Rogue.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Deadzone_Rogue.avif",
     "tags": [
       "PPSA26767",
       "v01.001.022",
@@ -1138,7 +1194,7 @@
    },
    {
     "title": "FINAL FANTASY VII REBIRTH Deluxe Edition",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/FINAL_FANTASY_VII_REBIRTH_DE.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/FINAL_FANTASY_VII_REBIRTH_DE.avif",
     "tags": [
       "PPSA08668",
       "v01.080",
@@ -1166,7 +1222,7 @@
    },
    {
     "title": "Serious Sam Siberian Mayhem",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Serious_Sam_Siberian_Mayhem.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Serious_Sam_Siberian_Mayhem.avif",
     "tags": [
       "PPSA07020",
       "v01.000.002",
@@ -1190,7 +1246,7 @@
    },
    {
     "title": "What Remains of Edith Finch",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/What_Remains_of_Edith_Finch.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/What_Remains_of_Edith_Finch.avif",
     "tags": [
       "PPSA06207",
       "v01.001",
@@ -1240,7 +1296,7 @@
    },
    {
     "title": "Darwins Paradox",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Darwins_Paradox.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Darwins_Paradox.avif",
     "tags": [
       "PPSA28608",
       "v01.000.003",
@@ -1265,7 +1321,7 @@
    },
    {
     "title": "Tainted Grail Fall of Avalon Excalibur Edition",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Tainted_Grail_Fall_of_Avalon_EE.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Tainted_Grail_Fall_of_Avalon_EE.avif",
     "tags": [
       "PPSA19411",
       "v01.025",
@@ -1293,7 +1349,7 @@
    },
    {
     "title": "Patapon 3",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Patapon_3.webp",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Patapon_3.webp",
     "tags": [
       "PPSA14322",
       "v01.000.003",
@@ -1316,7 +1372,7 @@
    },
    {
     "title": "Godzilla Destroy All Monsters Melee Remastered",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Godzilla_Destroy_All_Monsters_Melee_Remastered.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Godzilla_Destroy_All_Monsters_Melee_Remastered.avif",
     "tags": [
       "PPSA35245",
       "v01.000",
@@ -1340,7 +1396,7 @@
    },
    {
     "title": "EA SPORTS UFC 6 Ultimate Edition",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/EA_SPORTS_UFC_6_UE.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/EA_SPORTS_UFC_6_UE.avif",
     "tags": [
       "PPSA23566",
       "v01.005",
@@ -1367,7 +1423,7 @@
    },
    {
     "title": "Shing!",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Shing.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Shing.avif",
     "tags": [
       "PPSA02957",
       "v01.003",
@@ -1390,7 +1446,7 @@
    },
    {
     "title": "Foreclosed",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Foreclosed.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Foreclosed.avif",
     "tags": [
       "PPSA02483",
       "v01.002",
@@ -1413,7 +1469,7 @@
    },
    {
     "title": "Lost Ember Rekindled Edition",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Lost_Ember_Rekindled_Edition.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Lost_Ember_Rekindled_Edition.avif",
     "tags": [
       "PPSA33829",
       "v01.100.011",
@@ -1438,7 +1494,7 @@
    },
    {
     "title": "Neon Inferno",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Neon_Inferno.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Neon_Inferno.avif",
     "tags": [
       "PPSA31665",
       "v01.000.003",
@@ -1462,7 +1518,7 @@
    },
    {
     "title": "Planet Zoo 2 Deluxe Edition",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Planet_Zoo_2_DE.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Planet_Zoo_2_DE.avif",
     "tags": [
       "PPSA29934",
       "v01.000",
@@ -1489,7 +1545,7 @@
    },
    {
     "title": "EVERYBODYS GOLF Hot Shots",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/EVERYBODYS_GOLF_Hot_Shots.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/EVERYBODYS_GOLF_Hot_Shots.avif",
     "tags": [
       "PPSA26145",
       "v01.0017",
@@ -1513,7 +1569,7 @@
    },
    {
     "title": "YinYang Street",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/YinYang_Street.jpg",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/YinYang_Street.jpg",
     "tags": [
       "PPSA35023",
       "v01.000.002",
@@ -1537,7 +1593,7 @@
    },
    {
     "title": "Oxide Room 208",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Oxide_Room_208.png",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Oxide_Room_208.png",
     "tags": [
       "PPSA28979",
       "v01.007",
@@ -1560,7 +1616,7 @@
   },
   {
     "title": "The Sinking Forest",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/The_Sinking_Forest.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/The_Sinking_Forest.avif",
     "tags": [
       "PPSA27102",
       "v01.000.008",
@@ -1583,7 +1639,7 @@
   },
   {
     "title": "Keylocker",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Keylocker.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Keylocker.avif",
     "tags": [
       "PPSA23172",
       "v01.000.008",
@@ -1633,7 +1689,7 @@
    },
    {
     "title": "Abyssus Brine Edition",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Abyssus_BE.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Abyssus_BE.avif",
     "tags": [
       "PPSA32559",
       "v02.000.005",
@@ -1658,7 +1714,7 @@
   },
   {
     "title": "Kusan City of Wolves",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Kusan_City_of_Wolves.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Kusan_City_of_Wolves.avif",
     "tags": [
       "PPSA29617",
       "v01.001.004",
@@ -1682,7 +1738,7 @@
   },
   {
     "title": "Golfing Over It with Alva Majo",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Golfing_Over_It_with_Alva_Majo.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Golfing_Over_It_with_Alva_Majo.avif",
     "tags": [
       "PPSA27950",
       "v01.000",
@@ -1731,7 +1787,7 @@
   },
   {
     "title": "Death Howl",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Death_Howl.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Death_Howl.avif",
     "tags": [
       "PPSA30896",
       "v01.000.004",
@@ -1755,7 +1811,7 @@
   },
   {
     "title": "A Game About Digging A Hole",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/A_Game_About_Digging_A_Hole.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/A_Game_About_Digging_A_Hole.avif",
     "tags": [
       "PPSA30552",
       "v01.100",
@@ -1778,7 +1834,7 @@
   },
   {
     "title": "Achilles Survivor",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Achilles_Survivor.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Achilles_Survivor.avif",
     "tags": [
       "PPSA30454",
       "v01.007",
@@ -1802,7 +1858,7 @@
   },
   {
     "title": "Achilles Legends Untold",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Achilles_Legends_Untold.avif",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Achilles_Legends_Untold.avif",
     "tags": [
       "PPSA16626",
       "v01.014",
@@ -11948,26 +12004,6 @@
     "size": "13GB"
   },
   {
-    "title": "Dragon Ball Xenoverse 2",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_2/Dragon_Ball_Xenoverse_2.avif",
-    "tags": [
-      "PPSA08587",
-      "v01.004.002",
-      "USA to EUR Langs",
-      "4.xx BackPort"
-    ],
-    "akia_url": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiUmNVaEMvWHk5TkV2dTY0SXFyRVVnY2lpb1M0NWtDbEt2eS83dnRIdTJ2RE1NU09pVjZkSTlLRFdEYjhibFo1Y3J0Z2QrRVhxMW90R1VpWitsTlc1d0ZETnRDNUFGTnZPYmdRPSIsImkiOiI4TDlBR0d0ZnZSQU5ITDNwIiwibiI6IkFraWEifQ==",
-    "viki_url": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiQnBxdGdMNkJmZVlUMFJUeHlURVdMNTAzVC9LSFBhRFY3QytlbGt3Z0RFWXB1aUs2bTY5d0tXbks4dWduQ0NhVmFwRTJKNzRxSzdWS3RaZ1dpTFR5VFViMW5pdUFpamc9IiwiaSI6IjNDZEdkZzJEU2tFTHVva0MiLCJuIjoiVmlraSJ9",
-    "data_url": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiZk9sZDQ5RytFMm1HeG5RQitEOGVkR05iTzZDUzljSVR1Qk8yNGJoWFVKb2dtVWhyU2Q3djVWelk2b2Zic0FhVTExQ1B2VWVaSGUySDluWjl2TXlBRUFVNTFINnYiLCJpIjoicjBVSnpHajVDZFVaTVN6YyIsIm4iOiJEYXRhIn0=",
-    "filek_url": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiaE9BZXUzeUo5MXlTcVdIVk5ka3NncWFBWFBqa0VscDI1Z1BIeW1UMTBUTnNZbXFqU2JZRlBFZ3U2U2dCWWRhZWxSRXZDbk9pdmpBQjVzS3BzcGJzNGMvME5tLzQySms9IiwiaSI6IjhuMEY2cHZWTHN0ZElmZFYiLCJuIjoiRmlsZUsifQ==",
-    "vault_url": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoibWcrSzZXaXU2RVEyc0gvOWl5TXBIZU50OHB3SmI2OUc4NHc0NTJ3RTNwdkdyalhYeGpkWHlDckJQcEVGdDZKejBUenIrVTFZd1E0T2w5NHJRMEFkSHkyMFJnSVBJdz09IiwiaSI6Ikd5RnZvWGtuR3JLUVZRSloiLCJuIjoiVmF1bHQifQ==",
-    "credits_files": "High-Speed007",
-    "credits_backport": "DecKerr97",
-    "apr_emu": "on",
-    "popular": "on",
-    "size": "25GB"
-  },
-  {
     "title": "MechWarrior 5 Mercenaries",
     "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_2/MechWarrior_5_Mercenaries.avif",
     "tags": [
@@ -13785,7 +13821,7 @@
   },
   {
     "title": "CODENAME VICE",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/CODENAMEVI.webp",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/CODENAMEVI.webp",
     "tags": [
       "EUR",
       "4.xx BackPort"
