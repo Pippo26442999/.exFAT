@@ -1,5 +1,52 @@
 [
   {
+    "title": "Spiritfall",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Spiritfall.avif",
+    "tags": [
+      "PPSA28158",
+      "v01.001",
+      "USA",
+      "4.xx BackPort"
+    ],
+    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiWDdMTXVuWEVBRklzZUR4QW1ZbzZ3eTd5c0FFWmxMalYvVDRLQ1BqU2VXNzhhMmFLbUgrV05XQlVFRDRXNDJMc1FQTGNldlFtUzBMZlArdXhUYUhrZmZyb05qb3RHRHZhQnBkR1FxNlAyZz09IiwiaSI6ImJObmtjdU9FYzBQbVU5QXgiLCJuIjoiRGF0YSJ9",
+    "dump_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiTzJCa0JBQ3dOK0FySkdUUTQ2TDJuMW13RWJvaC9SNTRTdkdBeHdXWEZ1RmxVODJkVzlLRTl1Yk9iUGhSUzJHcDV5WTlIU2tDRTRBeFh5ak53eUcrc2QyeE9iQkVDcFgxYzRxdGJtL1BSZUU9IiwiaSI6ImdQSjlBWWpBSXdPbzI3OUsiLCJuIjoiRmlsZUsifQ==",
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoidGxFZ0Judm1HMmF0WFNzd3ZWOG5kNFBRd04rRjUya0dGcFJJMjh0YlBOUUdkNUw2RWc4WHY5Z1hoV0dMZGluWUpFUUk0a2h0SFh1ZVdEQUdKR3RWWmNlZ0FhNXNYZkprQkhXbkYvT3QiLCJpIjoicUlNYVZrZm1mRUFKbWhQTSIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoicXh3QnFsM1hFV2pabnpOL2l0RDc2cDFadFYzSVpPdHNiWmVsZ0JFbUZrdG9zTTRtdENjb2wrVDhiQ3Y2elNsa0JtSU82TlI5Tk85YlRXUWdwc3MvV0htWmxxT3duUURNOXE3NXUxN3RndWc9IiwiaSI6IjBqZmx5Y1B6VVZFdE13dXIiLCJuIjoiVmlraSJ9",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiSnJ3VkVZaFc3eDNiNzhPWVpBOGtmbllKS0tFTVdtdmI0cUM1MktiQUJEQ2ZKWnVpdUJIQTRDRklZWDFtU3RYUFhYd3RzV3B6bVhPYmh5dzV5VGhkNnYvNnhiT3FuYVFuRUlhd2RWcUgiLCJpIjoiZlVqWTFtVXdIRGozQ0VsViIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiMXNBMkdQemczQm90U1djMVFCQ1NTN0xsS3RFcHYvRUlGejl1T25POFRoTEUxS3dJRFV1VkxlWXN3bWU1enY2by9tK3BpZ3ZKTC9jSWNCWVVZOG1UcFM5cklRNm4wOXY3Z1N2YzFhVk1BLzQ9IiwiaSI6InFKTzRLWUhwcERtRTNlWmEiLCJuIjoiVmlraSJ9",
+    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiTmZGd1JnNzJvWCtqSXZBZE1hYzJEWVZtTGhVNDQzQnpQb0JSNWVFS1dpSi9lTnlFNnlTdW9pV1c5YXdHYjVYTDBpUTF0N1pSU1hPL2orcGpSUUNGblVLSysvMFcxcGlodE9EenZQczFVUT09IiwiaSI6IjFvUExDU0F6SFIwa1NkbVkiLCJuIjoiRGF0YSJ9",
+    "fpkg_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiVStrNys0MlNaY2tVakdjdTJuYzZndkJ2VVBCZGhCOVlDZFhVYmNvUTNjMTBCT21ONE03TFJMRzZlZGtIajB2T21LVTFJNUNGQ3ZZdGgrYzFacXEyTEVxOS9IcWVvR3NmaFJEZWxrVnJ5RVU9IiwiaSI6ImZOWVRWSHg2VWpSY0RvdUEiLCJuIjoiRmlsZUsifQ==",
+	"credits_files": "Niall",
+    "credits_backport": "DecKerr97 GUI",
+    "how_to_play": "FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated & Original Files PKG included.",
+    "apr_emu": "on",
+	"fpkg_size": "1GB",
+    "size": "8GB"
+  },
+  {
+    "title": "Disco Elysium The Final Cut",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Disco_Elysium.avif",
+    "tags": [
+      "PPSA03329",
+      "v01.025",
+      "EUR",
+      "4.xx and beyond"
+    ],
+    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiL01ldnc4b3lBMEJWZ05sWGFPY3NFSFpBU2dCZi90V1FRd2tYN0FtWUlVdTQwYUd2VWtZRm5GMHhoNjBYbC9PTmtCUERXd0I1M1g2V2orOGIrRUYvSXd2N0RGMEkrN1NyT3BOV1NzaWxqQT09IiwiaSI6IndZRThESXF4Q0NpNE5BTm8iLCJuIjoiRGF0YSJ9",
+    "dump_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoib1JkQ2I0Ty9vWmJkSlFqVEo5RnJEdkRHMjdndVg4YmtCcUV6VFdUeHpCNUJ1VzRqb2RTNXE3SHRDenBteXNmR2Z1UmJMRjdCQ25xNHdKK1RWS1hOa0hUWmxSU3RIRVJzemxJM2xNRVppNEU9IiwiaSI6IjBMSFBCbUJRY0lSZXp2amciLCJuIjoiRmlsZUsifQ==",
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiRmNiK2h3VU9NcG16T3crdURGaXRsa25JV0l5b3dLR3pXdUs1bkZ5cVFYQzlIUVcrQ2wyd3EzR1JjdmdKUkJsTVZNelg1TVloTVo0ZXB4UEVkTlpVejd6dEZyNE0veGVkZlhEUmpFRzUiLCJpIjoiaWFRWWlLOXc4VWFQWjJldSIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoibUVyTDdQaWZQajcxZDFjNW1LRHo5czZFUmZUbmg5K3I0YWk4RDBENFpuRVJhQTZZQnZPY2ZDd1JULzhPdmZ1Y3NlQUFhK1pqN1VzZzE5eEFUTXYrcDl6N25CRHV5cUk1ZEw4cWFpVmNSZVk9IiwiaSI6Ill0Zi8xYjY4ZE9JOC9LYzkiLCJuIjoiVmlraSJ9",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiRVhyZ1JQT2U2QjZjTkhwaWRyNnROaXRObVg0Z29ZK3JmdmxPKzE2eWNZRzh5QmxSalQvVGNrS1hlOG5GNCtMZXZWQVp5ek1EOUl1VHpjZ0Z2NVh0cU5idDVQM04zelI5TjRsSjl2WkYiLCJpIjoiZXE0aGVXeTAwMmpXMEdLRiIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiSHZ4NDJHUjIyMFZpRnhCRXpiRnB3YzFIUEMyeS9LdzRSY1c3U3drZkdFZEpUQ1RVR2Z2UjJ4ZzRUVjE5bzQwV2d2bWlLektjQk9lamRPYnBvOU1taDhlY0pZQ3lmbWlhM1hQWE8vMExIbzg9IiwiaSI6IjRlS0dueUUvUU96K3J6V2YiLCJuIjoiVmlraSJ9",
+    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiTW9XOFpPOXlKOWlxaEdPT1hDejk4Wk1Md3pKdGp6UDNIWDZiME1jQzZsNTR5ZGlrZEpMZlRXZjh2eXNMRkFVdU14RkRTclpLVTVBM09DYWtBSkdwdjg5UVVhTTZmYVk1VnEyQlpiYzI3dz09IiwiaSI6IkphVVlpUFlweEtCMjQ2cXYiLCJuIjoiRGF0YSJ9",
+    "fpkg_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiLyt2bkFMamd4T05SazNMaDFQdjlidEhERUNXQ1NQVjUwaGtURklmVmlCakxjTkh5NGF1TVduK0xZUmFxNVFmOFJBR2lBNUVubW00bnhxMm1KY1JVQ1k4dHM0UVBTOUNhcmgzODRzTzRzbmM9IiwiaSI6IkxhTE4vSm1IdllLLzFnU3YiLCJuIjoiRmlsZUsifQ==",
+	"credits_files": "Zhengpai Yanba",
+    "how_to_play": "FPKG atm is only working up to 13.60, use Dump if you are above.",
+    "apr_emu": "on",
+	"fpkg_size": "7GB",
+    "size": "9GB"
+  },
+  {
     "title": "DRAGON BALL XENOVERSE 2 Special Edition",
     "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/DRAGON_BALL_XENOVERSE_2_SE.avif",
     "tags": [
