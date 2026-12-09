@@ -1,5 +1,58 @@
 [
   {
+    "title": "Farmagia Deluxe Edition",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Farmagia_DE.avif",
+    "tags": [
+      "PPSA21484",
+      "v01.000.001",
+      "USA",
+      "4.xx BackPort"
+    ],
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiUHV6Q0YwcTJIaDVpdEU5T2tYMWYyTXNsNXFPRmtuOHBLc1ZrR3ZLdGdyS2E1TkxvVUMzZjFEQW80MmUwVUFnaVhhOGVqaCsrWkROMXlPZEYxUS9hZlhkZ1hBN1hhYVJHOHZseDZKTU0iLCJpIjoiKys0NE44Rm0yNmZRc1dLdiIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiOHFVdEpvVGp0ZFAvVlBlbW5IMkYwZ0JXejJLL05YVWVyN211M0g5dGdkUWc4aGV1SnFUSi9QSzc3SGZXcnhGWDFWMWUzcjl1TWNDYnl4b3BSeWZGWHE3NVZ1Y3ROMkNzZmc3VGdmRS82M1E9IiwiaSI6IkVubkpIVG1nbE5HNm5qZ2UiLCJuIjoiVmlraSJ9",
+    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiUE5wUHlaVjVERlhVZUVERDNpbGUxSFJwRVVlNExSZWJKMGhXeFJqS0d0bGw3V2lBZ0NlOGhqbzlmSGl6Z3dVY3VlelF2RjgvTng4bXJ2MXlFcnlmUVhUa3czWk9oNE1UdkVQYzBOM0ZRdz09IiwiaSI6InR1OHRiOUo4dEZucm1DYWMiLCJuIjoiRGF0YSJ9",
+    "dump_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiTjR4Z0dVUnd0M1lTQ094YTlFN1ZPYlg3UThpVTZWQ3JIVUNXd0JpVU5nR1pKbm8yRGZrWE5ab3RsdCtOQW80dXZGODVZUXAvbXdIdGh1akJ6NEZDOFN3TkxIaXJ4bS9BdUJxZXRSU0pjYnM9IiwiaSI6ImFMRVh3TXI2TE5GTjF6SFkiLCJuIjoiRmlsZUsifQ==",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiWTErK3Fid2szWGZDak5HUzNPcVVhdUo3Zyt3amJsMEVOZ2grRnRHSCtjUElpRWM2T2xEZHgwVE5JRWtTRDFNOEhBcHdSTDhUV1Bvc1pYN1d3ZmJnZDREN3hkR2NpalcwaHpiZTBBRlkiLCJpIjoiUDk4YjJKNEdMQ1E2M0lxbCIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiZ1E2ZnptczVlWnpuN0VHNlhEa1FJbit3TUs1OUk4SmdaUHY2YkNPeFZ4TjdUSktUZUFoenI5eEZaM2t2ZHlTbk4xTVdvbkpJM21ZK2VRS2ZkZGIvMnI5OHFUV2xYc3VhMDhFSkJKZStSMWM9IiwiaSI6InZGZFdEanFTK2FScjhQVG8iLCJuIjoiVmlraSJ9",
+    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiR3hUaHVTWjlXMjlIRW0vRVhGRXdZWmNxRWp3QzU0cFVsSG1ncFB0MitTL3BEV09YU2RTVWJHb29nYWt0VWZTb2YvamU4S2NoaWRVbXFNLzlmemplY1lEZUNKMldGb2x3Y0crZGU2NDc4Zz09IiwiaSI6InppSHprWHNtMGE2VEJ1YkgiLCJuIjoiRGF0YSJ9",
+    "fpkg_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiVkJOTXVwbm91L28vV3pveVc4ZnRXMWRlRnhBSWsva1Uxci95ZWFBcys0YW1tOHB4bkVRRXdwdmpQcHM2aW0wNTFDSUZjQzByWHpkbTJJMXc4SGViUXY2Rm51VWNSdnV5U1NpbklnZ25RN1U9IiwiaSI6ImtRVDhVRDFBbGZLVGRYZFQiLCJuIjoiRmlsZUsifQ==",
+	"dlc_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiNHhDWUYzSGNvb1ZLNngzK0ovQzc1WjZZNTZLVUxoamhzbGpzOUdmRG9iU3NMV3g1TWp0YXo1bmFaTitvbkgyWUJOTXgzaXA2SWl5NGxTYW4vUWRYczlEd1cySDZabElrNHFFSnVpeC9zUT09IiwiaSI6InpRMnhCSnd0bi9UUDEwOUwiLCJuIjoiRGF0YSJ9",
+    "dlc_vault": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoieENzZmE4dTIyamh0YzJtQVJZS3hvTmFUYWlyREdUTFNRakxoYnNxbUZ2a21Fbzg4UFRiV2tTbzRUV1ZDelk1TUtyUWlHQzJsNmxpMEdOSWRZcWljSXVsTXJQa3JZK0VXcE9TSTFvSFA5MHc9IiwiaSI6IjlVWW9CZnpjVWE0QXdjVzIiLCJuIjoiVmF1bHQifQ==",
+	"credits_files": "Xan",
+    "credits_backport": "DecKerr97 GUI",
+	"credits_dlc": "joe97tab",
+    "how_to_play": "FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 8.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+	"apr_emu": "on",
+	"fpkg_size": "8GB",
+    "size": "10GB"
+  },
+  {
+    "title": "The Legend of Heroes Trails into Reverie Ultimate Edition",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/The_Legend_of_Heroes_Trails_into_Reverie_UE.avif",
+    "tags": [
+      "PPSA11307",
+      "v01.005",
+      "USA",
+	  "DLCs Merged",
+      "4.xx BackPort"
+    ],
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiVU0vcTNQbk4zRGdXM0R2cTZISDVMLzlQWCtSVFVSbVMvWXdXayt2dG5pUDFLYzRUK1RhWGxpcGlxb2UwRUowTUxzNHdJTGxDalMvSWpMWkxzdHpuSVAzd3l5UmNQNThzSDZHY2F2elUiLCJpIjoiU2h6SGgrY28yenZHZkVQUiIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiNW11STVDWGJNU0NWNU9vbVlKQVBWeVdwelZpWjRXTnV6c0daYnpGWjdkY0RwU3dZdjJ5VThlVEJEUkVqTHFLd1lxK2l1c3o3UVdPQTlXSnEyOSsycFdiNmVycjYvVnorb0k4VGlkU2xtd2M9IiwiaSI6InVDYytWM2YrOFVJVGFPS3YiLCJuIjoiVmlraSJ9",
+    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoidU5OZUdHSG1FMXRRU0RHaDFOYWRNaHg0VzQxTXZkeXVNcjRSeHpVR3VhdzFKb3Y1dDJ1U2lhdlVFR2VPRlR1MVNrdUtxSmJYbzJSdXBFd29XUHlDNHVUVUJMbkg2VXZtMk9xcVpUcXd3dz09IiwiaSI6IlVsM24zamVUSjN6OXpzZSsiLCJuIjoiRGF0YSJ9",
+    "dump_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiYXFJNVZtS25jYXFmTUIzZDdTeUx0M3ZIVXcxeDRFb2Z2bUlVREUwWmhEUXNyVldOYzk4dFFaRUJNR3hhUE9Oak9GMkg0VmUzejhPdHNUOEMxbWpsTDhpY1J0d2dsRThDV29nL2owb1RDWFU9IiwiaSI6IkFhZDdUVTZZOEwvanovV2MiLCJuIjoiRmlsZUsifQ==",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiaERHb1FuZkpUc29leFFOMGtDbGNnSGl1RjhxRUhCbHFYUTR6WGdsaEFIZ3lFSEVkMTlwakIvalhtSU9iVVdOWEtvQUpheTQwSHNtK1BYZklKTHJLSnFySjRGVmFzY0RBMWhCVkd6YUwiLCJpIjoidjYzUDd6SWJrVy9kMlNIOCIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiNldWZWI4UWF3c3pRcWRmVWk0R3JkNDdrSHRCSkVJeE9NMFJqU3E4Z1p4NGtVVllYaVMxRzFZN0YxeVBIUlR2QnpicGxBSGdoSmtFUjhRak5LamhVSk5ENkdPRTRxNWp4RzVsVDBKVnpDVU09IiwiaSI6Ik9yeEc1ckwxMzFLMDNlQk4iLCJuIjoiVmlraSJ9",
+    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiQldESG5YbXl3TEtNTzRYR2htUmJiTzJudTJuOHpPWVRWUVpVbWxUUWI4eWl3aERyU0YxdG81ZzFoeWRsRnFUaU42WlhGU202OFdlNkhRZ0M5QldZZ1Z4L09ob3U5aGI2VS9LSytsc0ZDZz09IiwiaSI6IlRzRW9GNUVNRHV0WURUOFEiLCJuIjoiRGF0YSJ9",
+    "fpkg_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoidFNoK1ljcWZjMDN0bnp6RXBncUEzSHBtSzNRNWdYcjZlWDZiZ3NIVitaTnVHQ0grZTdDeEhoYng2bnltaHVKdVhaNzcrRXN2bTI1Unc1T1BQc2dWbGZSQTgxNGJlczhnMTNLSUowMUx1Tlk9IiwiaSI6ImtWd2NHUUUvLzlkRUpyL2giLCJuIjoiRmlsZUsifQ==",
+	"credits_files": "Xal",
+    "credits_backport": "DecKerr97 GUI",
+	"credits_dlc": "Pippo",
+    "how_to_play": "FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 7.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+	"apr_emu": "on",
+	"fpkg_size": "17GB",
+    "size": "18GB"
+  },
+  {
     "title": "Marsupilami 2 Salsa Palombia",
     "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Marsupilami_2_Salsa_Palombia.avif",
     "tags": [
