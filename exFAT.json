@@ -1,5 +1,100 @@
 [
   {
+    "title": "Crisol Theater of Idols",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Crisol_Theater_of_Idols.avif",
+    "tags": [
+      "PPSA28603",
+      "v01.006.001",
+      "USA",
+      "4.xx BackPort"
+    ],
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiMkxVYzA1SWpRdWNHV2hLQjZVVGJRUlRGU1hHYXkzdHI0SktwNTM4N294Qm1qbzNrenN4azRuZnpkU2hqNmxRWTV6eWxSWWE3bzNneE5OeElGK2lXUWZIYTJ2WjgybENoU0xFbDIxdEMiLCJpIjoidW52aUdlN1hYTjhUbzV5RiIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiQUVUbXltZzNyQnRyTEdZUDV3T28vc3lrMlA3bTJWYURubHJubkkzc0NLcXZFVVVUM1VUS0c3ODJQQ1pndUJBOXdhdUYxV255ZytJZmMzcm00Wkt4c21lSEVvbWNSaVFDU01QQXNKL0pINzA9IiwiaSI6IlJIMys5blowUFg5a2l5bEMiLCJuIjoiVmlraSJ9",
+    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiMkExbzl4YXpCTy9mQ0tEVkFWbURDdm5oQnZiWk9hUDBWeFBJMzgzZUZTYVpxQk9wL2Fia1h5R1dWb2RRK2R5M2VWZkxTTmdjZDA5b0cwaTViSGRIK0JlSjAwSUxrK3hvQ1NjZHhpaTMwUT09IiwiaSI6InFjeXRyellLZWhoMkJPZ2IiLCJuIjoiRGF0YSJ9",
+    "dump_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiTUxoWjNia2loa2VDWXhFekNxK3kyaHZHUkhBT0c0VkY3TnRiMDM4MW1PN2wwcEFrTnRVeWIrV0V3RjJBbk0reVZ1eUZlaDQzVldOOWIxS0ZocTIwRXFKZk1jcW1NeUpuRlFKMUVXVk9DNlE9IiwiaSI6IlVxUS9zNEp0T2poMFFROS8iLCJuIjoiRmlsZUsifQ==",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiaGJpYTB2dklYeGFUeis2eXhSNEc3YVhxVDdVNE4rY3l0MGFCbnB5VnBsVHpLNzByd1g2dUhiei9PbUhCaUo5L0dhWnB6Y3E5MlhTMVJmMGxQMUpta29lZHhaTXdYb0IwVU11enJNRjMiLCJpIjoiUGhvZnlINlNrbk92WUVrYiIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiSlVlREluQnpBK2VPQTh0NlhTZ1lYWEh0UE96bDZqNDZHeExzamx0YTZzUnZIU0ZWU0hsYzNsZFU1OGM4cmtCRno0bHRGNlBXTXFhaEtYY2Y2Y05zRUJtTm8yT2ltVWhGSkdIdWlNSFNjc1E9IiwiaSI6IlNSakpLK0tQTndCYUFCRzUiLCJuIjoiVmlraSJ9",
+    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiYjlTWmhKUHdDQzNxeTlZUVlDRE00eHB0UEVwL3lRTEw0cEt2OXVqcFYwb2hOdkZ3T05FQ1ZLSXQzZzR6amNKeHgvdjBsWmlaalY4YWlJNkw3bnVFZXZBR3pqazFoMUVienZqaTNqazNHZz09IiwiaSI6IlR2SUd1d1RHcUorVjdzcnIiLCJuIjoiRGF0YSJ9",
+    "fpkg_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiRHNQNEV6dVhNUWlQMXdsU0FlRnFQd25mcnF1WGpoOGhGSmE2UFA4Y0x2NEZYUkFhNXlackVVclpidDBtNHF1cFNyNU1pN2lpaHNCeEdLaVo3Qm5NejdQRGloaWZ6VEpCVGhjNWdselArTUE9IiwiaSI6ImkwSXY1UDR3ajRqZVgrZE4iLCJuIjoiRmlsZUsifQ==",
+	"credits_files": "Scene",
+    "credits_backport": "DecKerr97 GUI",
+    "how_to_play": "FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+	"fpkg_size": "15GB",
+    "size": "34GB"
+  },
+  {
+    "title": "Monument Valley 3",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Monument_Valley_3.avif",
+    "tags": [
+      "PPSA28915",
+      "v01.001",
+      "EUR",
+      "4.xx BackPort"
+    ],
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoicjhRZE5KWW1aNnFiQmx4VGFmUm15dmNKMkZIUWJIZVBWK1l3bHU1cmtzQzQ1RnFvVUduOVp6RlNYOWMzSTFVWU5aMWxyK1AxVjYxNVlGdjIzS2VJZW5LNno0dHVnYWswMWJjNG9ac0MiLCJpIjoiWFprQ1d1bXV3M25McUUvMSIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoibVpCZkd6NU9mY3VuUzBWRkI4WE9Gbmc5aHV4UEozb2Uvam1OSHF3U2YzT0hxbVlDREtSMkN1RCtTc3liUVhDK2RzeVNYZDRoSWdOZG9rd2I2Vm9GTmVTOHAzQ1piSU43QjZ5NElhbjIrczQ9IiwiaSI6Ikk5Z0x5bHNCWE9saktuNHAiLCJuIjoiVmlraSJ9",
+    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoidDEzYXJhU3RZTys0cXZVSUxtWGIxcnRlUDdHYzFXS0YyY1k4QUQ1MUNicEFjTFRmN3R1Y25FQy8raGVBc0s5ZWVHYStIM0tRVWdFSmt0VWV0OW54YVo5WHVVejJJdG1tTUxnRDNqdnJ6dz09IiwiaSI6IjU5SzcrVmt1S3BvR1Y4L0UiLCJuIjoiRGF0YSJ9",
+    "dump_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiWXYyU1MvSm5WSGZhUWFjOWxiV1BCbmdQaHM2YU9wUGF4emZxald1UTUzVjVkYXM5VFJ6L0ladVJNR1RFL2Q1UDA1bkx5WXBBSUxDRkRQS0ZrRk9wbm4za1oyOUdGcDhkL2E5aFJvY0ZIcmc9IiwiaSI6Ikh0b2xGNStOOG1YOVdleXkiLCJuIjoiRmlsZUsifQ==",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiYjQ4Y0tqVk0rdktNc1Q5aVg2b0ZXRXJJQk8za01mblVvNGdETmV4QllWcVZ6RFlWVmo4WGhrY01yZGl6aUZjV1ZVR2ZHczJNdG5vbHFRaGl4SEQycnpSa1NuNHgwRW13bEtKYStwZWkiLCJpIjoiL1pMTnJhUkJEY3hqRDkrRSIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiZTlFVmF5WjV6Ky90b216dzlEQXlERGE2YUZZMXowSlczWFlrOXIyakpnTW5PSkZwNkpZZFBqQUtmUzRqdm1wR2JjdXUwNUt5dHBQbW9yeHhHY1hUTkJ5U0J0WkxaL3YyMFdDN0oyQlpmS289IiwiaSI6IkdCZUNaUnY1bGkxQWZlTGQiLCJuIjoiVmlraSJ9",
+    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoidnRONmVNcFR5SXZnT283dkYxL2tkZWFVem12a2tVQjIrczJRWEJqNTh2K1Jwb0RkMS9kZ2E4MUpqODZkc2cyVUFoQjJXcmhZck5qQ0t5RG9wU05QejRVVjdwZTNCS0dVaWdLN2FXOUlndz09IiwiaSI6IkY3SUVqRkt0cnR2d0cxbnQiLCJuIjoiRGF0YSJ9",
+    "fpkg_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiZitib0FIVW5zUzdiZEdVQ3NDajEvZGNvNFVoSGVYTWYxeS9wRlJxVU8wZHRJYy8wWGx0UVZua1ZRZTJZUmttRE9mZHkraGRkcnJzVUt6U010c0JBNVhuVlgzTkEyK21jYUkydmpZSFhhMXc9IiwiaSI6IkY4UFgxdm1kaHNYcjAvZHMiLCJuIjoiRmlsZUsifQ==",
+	"credits_files": "Biogames",
+    "credits_backport": "DecKerr97 GUI",
+    "how_to_play": "FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+	"apr_emu": "on",
+	"fpkg_size": "551MB",
+    "size": "592MB"
+  },
+  {
+    "title": "Monument Valley 2",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Monument_Valley_2.avif",
+    "tags": [
+      "PPSA27039",
+      "v01.001",
+      "EUR",
+      "4.xx BackPort"
+    ],
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiZVdoUG1UM0lKMlNMemV0cWZ4VklOYUo4R2kvOGZZblRHRm1ROEsrV2szMTQ0WkJkRFN2SUI2WnRlN0dlME11dFJqS0wxWXNMUmVUMFFoejd6UzJja1dUd0lpQkhCdzkwelpsTWtYU0giLCJpIjoiWjlveXFVeWFpSTVPek5yTiIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiKzMyMElleEo4eDNyajQ5UE1sQ1pwSUxpUGRQZWg2RExHSEhRVGg3Ulpwbkk1a0U0MTVONC9tUjg1Qzduc3I5Y3VTakZHWnRibTF5Vi9Jeng5bVhJTzlHRkFNVnpCR2REK0JvNjQvSmtyM1E9IiwiaSI6ImlpSy84QWdyN3FCYlRwTUIiLCJuIjoiVmlraSJ9",
+    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiUkFPUFUvY1VyR1dkUDJlRUpCa1ZYYTdrdTdPR2FtV3plV05MTDkwc3hINlJwSlNrZ2FTN1ErMmNjOTN6YjRGQ0t0akc2bnpEazIzRHhpSHUwYlFORnNrbkxLZnUzSTBQZ0VGYlAxMStMZz09IiwiaSI6IjE5L2ZxTkg3YnRuVm13TUsiLCJuIjoiRGF0YSJ9",
+    "dump_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiMmZoQnVKSmlTQzFUZlFITlBwcWVvOERBQjNLWi9GTGZsNzVTdlpDazdxcWN2WXVtS1RVdmdrbFNLMGU2bCtxSlJwWEpZUjR3U1N6REFic0pxQ3BFak9IblRpclB2N1VRc0YwcnoxbFpKekU9IiwiaSI6ImxDUHRNZ010b2J0ZElxVnkiLCJuIjoiRmlsZUsifQ==",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiR09ESXEwbFRuMEcrZnl2ejQzUXdCaTM1VVd0VGhmTEY5WlFCL3RIbjUvWGR3Vm51MXUzUm5WdXN0dkVIOWxZUjdPN2JrN2pqWUNXck51MHowVjZ6WHlqMmg1Mi9WMmw0Z1M4THpBMDQiLCJpIjoiU0FXVm1BUWRxWXJHSkUvVSIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiSWxubFpvTHQybk54RllVZmN5Um5VNHNPMHhhR0xqbDZxbnZPSElkWURKOTdwdWdEalo0RWU5MEdhKzFzQXY0ekRRQzF4SnBJbVFqZEsweCtuU2p4cXpXY3R3VFJEa1h3ZU4yb3NTVEhDdnM9IiwiaSI6IktCVmVmNHFoMXcwYjkvbTUiLCJuIjoiVmlraSJ9",
+    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoialp0cTczb01PSGljakcvZWk2MXBaSGJUbXdTNFNxWTFoRlp1d1RnQnFxZ2lteDZFTVB4eDdSVytMY0ozRXB6dGIzcE00SUR0cU1HcU5JUUpOQnNqZng0ZmNDUk5Hc1ZHMUtoeVpmVmVFdz09IiwiaSI6InVBUWh5RncvakE2RklRbEQiLCJuIjoiRGF0YSJ9",
+    "fpkg_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiZ0NxeEp0TTJMRkJNVmh5UVpVaDBSay80Vyt3TjM0czExWnBEZEN5UnladThjcGp2QkcwZXYyMElOQ0NsbFVMdU5PN21HVk1FdklxSmlXdTc4U2o4WVAvckx0V3U2SVYxc0NEb0JNY2gvaGc9IiwiaSI6IkFqUWNwaFFSTTkwbzljU2ciLCJuIjoiRmlsZUsifQ==",
+	"credits_files": "Biogames",
+    "credits_backport": "DecKerr97 GUI",
+    "how_to_play": "FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+	"apr_emu": "on",
+	"fpkg_size": "421MB",
+    "size": "475MB"
+  },
+  {
+    "title": "Monument Valley",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Monument_Valley.avif",
+    "tags": [
+      "PPSA27038",
+      "v01.001",
+      "EUR",
+      "4.xx BackPort"
+    ],
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiSUFKMmxZK3o4OUdISmdZYUJtTm1xRm5sb2dMTVFPQjZOblZSbmU0R2s4MzJ1NmVHQnlVcGQrb3pGajZ1V3ZDT0JkWWRUNWVTNnRvWW0ycjN0Y2FYNS9sOUVFUFJvU1phSUxZZmJ5MzciLCJpIjoiMk8vd255c2ZlNVdWUE9xKyIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiKzJrVzVodXFXMkt0aEpHZ1drT2F0d3VUL2luOE9Ed2dycWVPM0YyaTJIdUZJa0ZxSVpBTDlpbk10b2xHMW5YWGxiZDRhMzVqZHE4SlRvMzhCZmRhUlR0MDB3Qm5QbnVSWEdUYmpzWVRraDA9IiwiaSI6ImhMRG5DbkdQR29vUExDNFUiLCJuIjoiVmlraSJ9",
+    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoidWNtR2Y0R1hjSFQ1OVdOYzdHMnp2WGRGQTFWcm82ckZqazBBQk1rUjU5V0FsT3dkU2ZWRlJycG42WkJNMGN5Sm1xRmUwZXJWeU5SbXBic05GRWUzR0ttWXdyMkVMZkJZWDk1dEpHeDdPUT09IiwiaSI6IktPNnpHdUpCVHhpVFFpOEciLCJuIjoiRGF0YSJ9",
+    "dump_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiNlRrd2Z4dDFiTXNGWWdpTnNpRWJNTzF1NWxFTWlnaDNzcGhocnVEWElQVmN3U1kyeHNVZEhvdVpNS1NsczBUVHp5NVlTLzJaNjUvNVo1WTJlNmZhSVUzR2szUWNtYVF3bVowOFk4OFNHaXc9IiwiaSI6IkFqd1hTT05ETGF2dEh1bFoiLCJuIjoiRmlsZUsifQ==",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiZmdTd2M5RkpHckJDbFZiUURndGI5YTMyVE5ZdjBjdklYeUkwaGZNRXNycU5CUXp5K2tkSDdxZ0wvWEthS2dSRlAvSzFrUE9TOXNoZ3B6clpQQjBVZmFydURvMkdnWUd2djljM3Jqb2IiLCJpIjoiK0QxY2U3c2YwaVRxNkMxVSIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiSlFQWWVZcmlrbnRibm1kK1Mwd1NqbG4rMTl5Tm1JL2ZDaldqa3VEWDFUanNsOXBqejE2cThidFJid2xVelI5aTN4dUdWcWE4OEhJb3lsNzJLVlNZK2oyNUxCdjFzUEE4dFRKUGdSMTJzRkk9IiwiaSI6InZhNUlUTi8zcDFqMUlxM2oiLCJuIjoiVmlraSJ9",
+    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiZXVHY0lHZWh3YklnQkJwRHJkdzlKMHlFVGkwZXhjalQ5aWJmbHpqTTIzVUdiM2tYdHo3NzdNMVZIRkZkVnpZZjZJd0QrSGNMTlFleGZkbTRYUUdhdEtFUTR3Zkc0a3pGa1EvYzAxNHBldz09IiwiaSI6Im5DcVJHblNKa05UNFZVM1AiLCJuIjoiRGF0YSJ9",
+    "fpkg_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiL3I2UlRra1RJS1lBa2d6RjhtSVVxZnA3cndPVGxIY2JiNDdORzFLV0FBQzFySktQRGw0TjJINGNHKzJEKzFINGZZdGFobWhHNnlpMXUzUnVKUFlOQm1ZU1ZoQ0I4NGxEdnluNGFBcE5DWlk9IiwiaSI6InZJNGdBZWh6R3Q5SG1YVi8iLCJuIjoiRmlsZUsifQ==",
+	"credits_files": "Biogames",
+    "credits_backport": "DecKerr97 GUI",
+    "how_to_play": "FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+	"apr_emu": "on",
+	"fpkg_size": "388MB",
+    "size": "482MB"
+  },
+  {
     "title": "Farmagia Deluxe Edition",
     "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Farmagia_DE.avif",
     "tags": [
