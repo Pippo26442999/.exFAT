@@ -1,5 +1,60 @@
 [
   {
+    "title": "ANOMALITH Deluxe Edition",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/ANOMALITH_DE.avif",
+    "tags": [
+      "PPSA29381",
+      "v01.001",
+      "USA",
+	  "DLCs Merged",
+      "4.xx BackPort"
+    ],
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiMllKRXVITEVsVjhJelcxNTdXZlFUc094ZlBQdCthbTEyR0tyWUhzSFZLNUhCVXlzai9SakkraHlMTnAvRDR4VlVZNi84YVU1UW10SVdnUERZUitqL0RVQ3V6UnlvRjYzYlpRRWlnQVgiLCJpIjoia3BoK0hvQXliRHd3bVkwUSIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiMmhWbkRYZ0FtUmJSdW1jTmI5ZHVKRURPSEhJdU5PcGd4eUJNdzFWZU5HallJdUQ4djJ1aHFpSHNCUCt3MGdhdlFJODJBWU5LOFBtOEhzR0ZpNmtxWFMwVHlsaEowcmxWWnJTNmVNcXlQNU09IiwiaSI6IjkxV1VSVGdlK1hObEVsRkkiLCJuIjoiVmlraSJ9",
+    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiNE9OSGFWbmZ6K29vVjRoZWJpV3ZiTE85ZWRWRzVlUFh0NFhZeHE4OU1NWkVyNXh5RDQ5blhRQkdndWNBd1F0Ylp6TVhmOWoxVXlidk9EZ1hMTzc4SkFEVFM5L3Y5MEVxUXB1VFJ4d2NOdz09IiwiaSI6ImlPNWtycHZYbERHWGFxbksiLCJuIjoiRGF0YSJ9",
+    "dump_vault": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiRm8vL1Y3aXBhay81VFA5VHhYRVBYUDh4TGVJa2VpSGU0Z2hyVU5wVlZ2VXdqQW9vVzJmdXE0YjV6VUFpKzhmbEloTW1EQW9FQTVuWDdVQzdyVEZmZG1tbEhLM0dNR2RGck8vR0RSV1RMZm89IiwiaSI6IlpGR1lEUytwcGVRSy9GQ2kiLCJuIjoiVmF1bHQifQ==",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiVjI4YVlDWjhTU0ljU01GZ1l4K2QxRVBVeC9ubnFJODk5UTJyYzJSSkhxUU5BQUZVT0Q3dEhIL1ljTWRrOC9aczZCb2xtSFpSeTUyWld5bFdVR3RkbjNBbk9ORWFaSDMyb1hBSXp3TFEiLCJpIjoibUNZaUYwa1k3L2dZWmJyTSIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiUmpid0Z4R050VmJjR1VNb0RudVFrcEVqVUpsbzA0R1U4MVNWbGZCcmJ5VUJxR3g4UjVROWkzK1BXZEpqUFpVZzVUODlWM3dDWDBCWkM4cytCbDhYajVNVFNBV0Y4L3ZTWlpMNE9xcXo3ekE9IiwiaSI6IjV3VHk0VnJkWS9jWEh4L0YiLCJuIjoiVmlraSJ9",
+    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoieUdYcFBCemY1WmdGdUZSUG5TT0hZWlRNeGw0bGdCTWQ1bEF5UXM1dkRsdEFsSHlRS1Y2ZXZnNUU4aWJ5amtVdmRGK1Nuc0lMMklmMHNOZFZERWsyYm8ySVd4OHAxalZjSWFsZDNNWjR2UT09IiwiaSI6ImZCK003cXMybVlYb2RtUEYiLCJuIjoiRGF0YSJ9",
+    "fpkg_vault": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoibllqQ2x3a0dHTFRLK1BZNGtqQm9TeTZ5VzVsTTVqZGpwaHU0OTJsT0FuU3JpWkU1dURrSFZsOGgwL0FFVWRmTFN3djJBK0hTV1ZUQ2RpeXNQU3ptZkJoSm1UR2lMci9wTVRhUGdvS1lJK2c9IiwiaSI6IkQ0cURJOGptMHM4OHFTR0YiLCJuIjoiVmF1bHQifQ==",
+    "credits_files": "PuCDoN",
+    "credits_backport": "DecKerr97 GUI",
+    "credits_dlc": "PuCDoN",
+    "how_to_play": "FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 12.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+	"apr_emu": "on",
+	"fpkg_size": "15GB",
+    "size": "20GB"
+  },
+  {
+    "title": "Clair Obscur Expedition 33 Deluxe Edition",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Clair_Obscur_Expedition_33_DE.avif",
+    "tags": [
+      "PPSA17599",
+      "v01.500.600",
+      "EUR",
+      "4.xx BackPort"
+    ],
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiR052NmljVWVyQ1c3RXY0ZS9sSEwvUGdnOUlRMVlQNk9ZRXZIQVBGNGFnMnQ2NjhuVDdpbXhyVUVhOUM4OHk1V0JDTmxMWFNZc2s2Z0R2QVlqOTArZWViM3FRUkJETUdaa0UwK3RYemwiLCJpIjoiVStUVnlES3Y1QzMxNHc5USIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiVVZyeW93NEc2R0h6ODVKV1Z5enV6RlI3blVGdTFKc0NMZ0NXVnJhMkNobitCeUd0d1VFdWZTYXVCWDUrcVQxSnU1MlN6Mmdlak1pZkczTUNMTzdvT2lIeTcxY1BxczlTWk9CV0N4NGd2Wk09IiwiaSI6ImZ6MUlNZmR3L1RVMmJoYnkiLCJuIjoiVmlraSJ9",
+    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiSVRwN0VlT1JSMVJZSXMxV29hRDA5RFpyS2JraTdEbEVDTUo1QWNnRFkyYkRDYjgrbFhxUjZKNlk5MmdqTDFsVktmR3ZQdjRmQXRWSEdWT3A4NnB2TVc3VXR0ZDdnR05seDBBeXJlb1J3dz09IiwiaSI6Ik9mRFNLa285K3VKT0g5Z1kiLCJuIjoiRGF0YSJ9",
+    "dump_vault": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiU1F2N2Jzcm82TWF1dGI5ZkNKSDZFRnI4dG9Oc2R6ZGcyK2Nrc3VkWkR6MjQxZFJteHd1N2JoYlFyamh2eFpKWmVsMVl6a0xxcC9tTGprOGJXRXM2d3dHREordlkydmZGZmlEdFkyQzNsRXc9IiwiaSI6IklLN05QMnVDaGRSODFwWVIiLCJuIjoiVmF1bHQifQ==",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiZW9Db0hWL1ZDaitLUkc1eXNIMm5Pb3JPVnpOeXgrNG1Gd2NObFYzTFYzaS95WFAyRENUam95c0VzOXA2aXZkME5tMGIxOUVlM0Z4bTVpWWpPK2N5MnJXY05WUWQyWmZkSUR5Wm1lbDMiLCJpIjoiTldFS0tyS3ZpZjdVd2QxcyIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiUmtZTWZ1M0JBZ2ZJSloycldFamllaWpCWnorRDRxTUM5d3RhUmx2anNMeDExSjMwSVVHVWN2czVBUFlGb2lPRXFxNzRkdEVZa0ptODVRWW5SV1djUHhFdFliV2kzU0Q4b1h3cFJZK2NPbzA9IiwiaSI6IndEdXhCRyt1Ri9ic3d0QWQiLCJuIjoiVmlraSJ9",
+    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiVnVnTnN1QzlrR053dEZIa2ZaQVpOcUsvM05oQXpTQngwQXcwRERSRVlMbjFsMDcyVWhhTlR0TXljQ0VVdEpKSTJWRkUzaVBNMU9UUWdlVlRSMUZjd2VhN1NUaTFOVEF4WWNkVFdJdEV0Zz09IiwiaSI6Ikw4aHJUQ3RnNG1Ja0EvMzEiLCJuIjoiRGF0YSJ9",
+    "fpkg_vault": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiazN4QnRmczVHbytuclF5VUtZeHBNdTlRZmlhYm0zNzgzWk41STdJTGJTa0RROTBrWHZ3OVQ3OUVTM1N3MHNCTElyY25oWWUrcXFrZVZlRlZ1ZFVLdkhjU09XMkVEOVVmWEE0QWJlSUlVRWc9IiwiaSI6IkJ5VHB4TmtlTDVLMGlUc3ciLCJuIjoiVmF1bHQifQ==",
+    "dlc_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiWFlyejJnNmRlWVMwMHcxd05Pa3RkbEJHQk1ocHkzVzVaWHFJTTFDRWxYQXZFNFVHUFhiWEZPREttcThkSjZjVjAzbjBSVWVxRm9SV082WkdmZGF3d0xIVkF1dC80U0M4UFBoREx6T1F6UT09IiwiaSI6ImxyRnlJblk4R2wxcmlZQzciLCJuIjoiRGF0YSJ9",
+    "dlc_vault": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoidEVEK3FnNlJ1c0MzankxOXpXQzFrZ3BMSWI0MmlOVWdZWWNtTnpnK29TQWw3UU1MVDJ0UG5STVZGZlJWVUdCVENKbkNxUEhDWW1jeW85ZnJGSHJPUjJjRTBKb2xWczhvTlJ2ZjhMckN0TDA9IiwiaSI6Ik8reFF4cTNKeS9rRzJmcEQiLCJuIjoiVmF1bHQifQ==",
+    "dlc_viki": "https://pippo26442999.github.io/link-lock-pippo/#eyJ2IjoiMC4wLjEiLCJlIjoicU8remdIaGRxZ0xvdFFsSG5QOHAyZFVHTjMzLzVzbTFURjUyV09lZlNCUTNUSXFGTXNqZjgyZ3luQUVmTWFDS3VxaHQiLCJzIjoiWmFORE9XdjJZcG1XN01kVDNhOENHQT09IiwiaSI6Im5zQXlRbitWUXRzaXkwbnkifQ==",
+	"credits_files": "Xan",
+    "credits_backport": "DecKerr97 GUI",
+    "credits_dlc": "Pkykzhack",
+    "how_to_play": "FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 9.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+	"apr_emu": "on",
+    "popular": "on",
+	"fpkg_size": "41GB",
+    "size": "77GB"
+  },
+  {
     "title": "Way of the Hunter 2",
     "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Way_of_the_Hunter_2.avif",
     "tags": [
@@ -19236,29 +19291,6 @@
     "credits_backport": "BestPig",
     "popular": "on",
     "size": "34GB"
-  },
-  {
-    "title": "Clair Obscur: Expedition 33",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_2/Clair_Obscur_Expedition_33.avif",
-    "tags": [
-      "PPSA17599",
-      "v01.500.300",
-      "EUR",
-      "Standard (9.xx) + 4.xx BackPork"
-    ],
-    "standard_akia": "https://pippo26442999.github.io/link-lock-pippo/#eyJ2IjoiMC4wLjEiLCJlIjoiMkdqTWNXWkNLdXZnYW44WnYrdmZicmJNU3psV3NuNUQ3TFRJS3NYaGRKVU9kVkVEaGhodUp5VERrcDZzU2RPYWErRWM4akhqIiwicyI6IlJrQ1o5L2p2MVByejZtanZJdUlRUUE9PSIsImkiOiJNTDJFdUNrMGpoeTAvckpXIn0=",
-    "standard_viki": "https://pippo26442999.github.io/link-lock-pippo/#eyJ2IjoiMC4wLjEiLCJlIjoiTGh3NU14UnJ6U1J2YVBSVEo0LytDVFhJc1UvdkpGSjZrbDlwUEkvZWpZQmlLOFNqU29Ka28rbHRBYjRGTTJpbEVNVWMiLCJzIjoiM1RtNCtJVFJQMXlSSStYL256Z3M1dz09IiwiaSI6InJreFpuUEhMK0pJbndYZFgifQ==",
-    "standard_data": "https://pippo26442999.github.io/link-lock-pippo/#eyJ2IjoiMC4wLjEiLCJlIjoidC91SlQ2UE5jS2Vaa1MvNjh2MmF1OWtPUzNPdG04aFhnRVNFWHU5bFhlbU1QRFYxZzhRazdTL0svUjBiZmdnVUNRPT0iLCJzIjoidXRoNXZJMmNNbXNtSGFnRHRvazhSQT09IiwiaSI6IkpyYmthc3JLeTdaaTM0TEQifQ==",
-    "backport_akia": "https://pippo26442999.github.io/link-lock-pippo/#eyJ2IjoiMC4wLjEiLCJlIjoiSnc2N1RkSU5oUnRlRXdtTVRTYUhQRkh1bWZWQUc5WFBaNSsxeWFvS2ZYajF2TlV2MDRZdHMybWYzUThBWGFhd0xiTTRrS0JXIiwicyI6IktzcEhoMkdXNlJNaWZIOUM2KzBCMmc9PSIsImkiOiIweHo1UHNXSTdYdlh1RWhtIn0=",
-    "backport_viki": "https://pippo26442999.github.io/link-lock-pippo/#eyJ2IjoiMC4wLjEiLCJlIjoiN2Y2Rkhyd3lnNXE2T1pEcDl6bUJJNHFFSzBudU5HTzBkM1BKeDlEZHNydEc2UE1BcWt2czIrTmpxZjJ3aHBxemNUZFoiLCJzIjoiTkZ0MHlXN2hmdTVKYlQrM1NHV0Jhdz09IiwiaSI6Im5BUHRnSEVqNHhpaWNXN0kifQ==",
-    "backport_data": "https://pippo26442999.github.io/link-lock-pippo/#eyJ2IjoiMC4wLjEiLCJlIjoieU1KS3RrOVBUT29sdTJORldMTWVwbHJWQnlzb3VRSUZBa1lJNWM3QTZLU01KdlUxL0tIOVpZdG8yWG5ZSlJuUGZRPT0iLCJzIjoiRHlQenBLY2ZmcFAxcEoxT0VkLzB1Zz09IiwiaSI6IkhTWFUwRm4rVG1FWjRkRDEifQ==",
-    "dlc_akia": "https://pippo26442999.github.io/link-lock-pippo/#eyJ2IjoiMC4wLjEiLCJlIjoia2N0WVp0ZUZPL2lzQ3R3UGxkdFdtS01hZmRrMUFDbUNlQzlmNTh4eEJUVFdtankvTXJlN0FzUlU1M3dEOGNkbzEyeHZDMXY5IiwicyI6ImprMFZGbXFGZTl6bkEvNTUyVFB2VlE9PSIsImkiOiJuRnFOenZHWFVHYXIrb0VBIn0=",
-    "dlc_viki": "https://pippo26442999.github.io/link-lock-pippo/#eyJ2IjoiMC4wLjEiLCJlIjoicU8remdIaGRxZ0xvdFFsSG5QOHAyZFVHTjMzLzVzbTFURjUyV09lZlNCUTNUSXFGTXNqZjgyZ3luQUVmTWFDS3VxaHQiLCJzIjoiWmFORE9XdjJZcG1XN01kVDNhOENHQT09IiwiaSI6Im5zQXlRbitWUXRzaXkwbnkifQ==",
-    "credits_files": "High-Speed007",
-    "credits_dlc": "Pkykzhack",
-    "credits_backport": "BestPig",
-    "popular": "on",
-    "size": "72GB"
   },
   {
     "title": "Dragon Quest VII Reimagined",
