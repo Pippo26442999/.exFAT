@@ -1,4 +1,29 @@
 {
+          "Clair Obscur: Expedition 33 Deluxe Edition": [
+    {
+      "version": "v01.500.300 - 4.xx BackPork by BestPig",
+      "date": "2026-05-22",
+      "size": "72GB - exFAT",
+    "akia_url": "https://pippo26442999.github.io/link-lock-pippo/#eyJ2IjoiMC4wLjEiLCJlIjoiSnc2N1RkSU5oUnRlRXdtTVRTYUhQRkh1bWZWQUc5WFBaNSsxeWFvS2ZYajF2TlV2MDRZdHMybWYzUThBWGFhd0xiTTRrS0JXIiwicyI6IktzcEhoMkdXNlJNaWZIOUM2KzBCMmc9PSIsImkiOiIweHo1UHNXSTdYdlh1RWhtIn0=",
+    "viki_url": "https://pippo26442999.github.io/link-lock-pippo/#eyJ2IjoiMC4wLjEiLCJlIjoiN2Y2Rkhyd3lnNXE2T1pEcDl6bUJJNHFFSzBudU5HTzBkM1BKeDlEZHNydEc2UE1BcWt2czIrTmpxZjJ3aHBxemNUZFoiLCJzIjoiTkZ0MHlXN2hmdTVKYlQrM1NHV0Jhdz09IiwiaSI6Im5BUHRnSEVqNHhpaWNXN0kifQ==",
+    "data_url": "https://pippo26442999.github.io/link-lock-pippo/#eyJ2IjoiMC4wLjEiLCJlIjoieU1KS3RrOVBUT29sdTJORldMTWVwbHJWQnlzb3VRSUZBa1lJNWM3QTZLU01KdlUxL0tIOVpZdG8yWG5ZSlJuUGZRPT0iLCJzIjoiRHlQenBLY2ZmcFAxcEoxT0VkLzB1Zz09IiwiaSI6IkhTWFUwRm4rVG1FWjRkRDEifQ=="   
+    },
+    {
+      "version": "v01.500.300 - Standard (9.xx+)",
+      "date": "2026-05-22",
+      "size": "72GB - exFAT",
+    "akia_url": "https://pippo26442999.github.io/link-lock-pippo/#eyJ2IjoiMC4wLjEiLCJlIjoiMkdqTWNXWkNLdXZnYW44WnYrdmZicmJNU3psV3NuNUQ3TFRJS3NYaGRKVU9kVkVEaGhodUp5VERrcDZzU2RPYWErRWM4akhqIiwicyI6IlJrQ1o5L2p2MVByejZtanZJdUlRUUE9PSIsImkiOiJNTDJFdUNrMGpoeTAvckpXIn0=",
+    "viki_url": "https://pippo26442999.github.io/link-lock-pippo/#eyJ2IjoiMC4wLjEiLCJlIjoiTGh3NU14UnJ6U1J2YVBSVEo0LytDVFhJc1UvdkpGSjZrbDlwUEkvZWpZQmlLOFNqU29Ka28rbHRBYjRGTTJpbEVNVWMiLCJzIjoiM1RtNCtJVFJQMXlSSStYL256Z3M1dz09IiwiaSI6InJreFpuUEhMK0pJbndYZFgifQ==",
+    "data_url": "https://pippo26442999.github.io/link-lock-pippo/#eyJ2IjoiMC4wLjEiLCJlIjoidC91SlQ2UE5jS2Vaa1MvNjh2MmF1OWtPUzNPdG04aFhnRVNFWHU5bFhlbU1QRFYxZzhRazdTL0svUjBiZmdnVUNRPT0iLCJzIjoidXRoNXZJMmNNbXNtSGFnRHRvazhSQT09IiwiaSI6IkpyYmthc3JLeTdaaTM0TEQifQ=="
+    },
+    {
+      "version": "v01.400 - 4.xx BackPork by BestPig",
+      "date": "2026-03-24",
+      "size": "66GB - exFAT",
+    "akia_url": "https://pippo26442999.github.io/link-lock-pippo/#eyJ2IjoiMC4wLjEiLCJlIjoiTzBJdVpoZUd2R05IVmRteTdaZHIxY0k3SUQwK0ZEQ0Q2elVzTkpJNEc5eHBCNmE2Yy9HNUNkNzRkaThnVDJRM0VxNzAwMm9VIiwicyI6IkJ4Y1dneUhRRXJON3F4R1FKbHpLSmc9PSIsImkiOiJRVmR3dFRCZWlObjBJQ1RHIn0=",
+    "viki_url": "https://pippo26442999.github.io/link-lock-pippo/#eyJ2IjoiMC4wLjEiLCJlIjoiOWIxZUt3d2RyS2JBbFdiV2hLSG1kTm5mZ1lLVGFTWjdNM1B1YVdKdnBVMHJkdDU2SVQxSmxwMHZCck1DdmtlMGZyTDAiLCJzIjoiT2d6MVN3bjFhVCtKK1lMOHBOTEpudz09IiwiaSI6IlIrdWVPR1N3a1VrM1FEYXAifQ=="
+            }
+  ],
           "Granblue Fantasy Versus Rising Legendary Edition": [
     {
       "version": "v02.610 (No DLCs) - 4.xx BackPort by DecKerr97",
@@ -1590,15 +1615,6 @@
       "size": "34GB - exFAT",
     "akia_url": "https://pippo26442999.github.io/link-lock-pippo/#eyJ2IjoiMC4wLjEiLCJlIjoiRWhLOWJUQ3BNQVVjekRlVkVIVDY2YXY2UUk1L0VpbC81enZ0NUNqbVdQZ05DbUxYcnYvZE9tM05FQzloZ2RuV0ovMHQwMEk1IiwicyI6IjdVRFBIaUR2M0pBMUZ6bG0vNGdDOGc9PSIsImkiOiJ0ZDVGMTMrWXgyWE9mcW5wIn0=",
     "viki_url": "https://pippo26442999.github.io/link-lock-pippo/#eyJ2IjoiMC4wLjEiLCJlIjoiT1ZBWHZadDBUN0dVNU5rT0hpNFFoUmtwWWRKU1NzQjlNUnFzaU1sbk4vbmtmMUxZaUNHUEFBeTZUUlMzUUZRRWFFVHciLCJzIjoidVFGR3o4bXY2c041Rk1ESldIYlluQT09IiwiaSI6ImJlU1owakw5a3RIOFJlMzMifQ=="   
-    }
-  ],
-       "Clair Obscur: Expedition 33": [
-    {
-      "version": "v01.400 - 4.xx BackPork",
-      "date": "2026-03-24",
-      "size": "66GB - exFAT",
-    "akia_url": "https://pippo26442999.github.io/link-lock-pippo/#eyJ2IjoiMC4wLjEiLCJlIjoiTzBJdVpoZUd2R05IVmRteTdaZHIxY0k3SUQwK0ZEQ0Q2elVzTkpJNEc5eHBCNmE2Yy9HNUNkNzRkaThnVDJRM0VxNzAwMm9VIiwicyI6IkJ4Y1dneUhRRXJON3F4R1FKbHpLSmc9PSIsImkiOiJRVmR3dFRCZWlObjBJQ1RHIn0=",
-    "viki_url": "https://pippo26442999.github.io/link-lock-pippo/#eyJ2IjoiMC4wLjEiLCJlIjoiOWIxZUt3d2RyS2JBbFdiV2hLSG1kTm5mZ1lLVGFTWjdNM1B1YVdKdnBVMHJkdDU2SVQxSmxwMHZCck1DdmtlMGZyTDAiLCJzIjoiT2d6MVN3bjFhVCtKK1lMOHBOTEpudz09IiwiaSI6IlIrdWVPR1N3a1VrM1FEYXAifQ=="   
     }
   ],
       "The First Berserker Khazan": [
