@@ -1,5 +1,53 @@
 [
   {
+    "title": "PAW Patrol Dino World",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/PAW_Patrol_Dino_World.jpg",
+    "tags": [
+      "PPSA28676",
+      "v01.001",
+      "ASIA",
+      "4.xx BackPort"
+    ],
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiZElTdXgwUHlGZGFaK25xVUJVOEF2U0xtcHR1Q0ZsWHZTdXpuZnl3aktPOGxuSnFEN0Mxc2RqTUVHNnUvV203L294aktCYWhBNjZwbUZCR0tTOW5CSXpnNjRqd2UyM2JhOHlIU2xNV0EiLCJpIjoieWZiYkljbEMyOHJEaytLUCIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiZnk1Q0xxTmNaSHNvYytoZGhSTmVBT1hLa1RpM0JLZ2dIMUFTQWJiV3EzVEl1ZnV2dzlIZ1NiUHh6UXI1U3F5T3FXdEJYazZyRk5QWGh3Nkc1YTZMSmREOGVoazJnVUZaYm1MSXBFbjVPOGc9IiwiaSI6IjB1b0JmUFRHbXBSZHNFVGEiLCJuIjoiVmlraSJ9",
+    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiSEYxbzBMa1A1bU5Ub1V2SGdEcmM0eVBCeTh1T2tQdSt0dXV4eUFXY3luK3hrNHp4YUdqSnk0R25Idmg2R0Q3alBldmlvWmc5OE5aUVVLWkthbUh4RTl3SnRxcktvdlJWUGFXdGZCWXdnUT09IiwiaSI6ImU1aDYxdm84aDF1ZHVLSkciLCJuIjoiRGF0YSJ9",
+    "dump_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiSHl1dysvRy80ODVEYjlKd0EvZ0pnYklCeEN0MFdVTGs4QU5SZFA4MEIzeGdGVExIZ0tVNSs1YlRmTUZ4WkJiSzkwU2xaemljRjkyZTE1S3ZaM2IyeGIwcHFvRUZFMW11WThiZ3k3RHBqMkk9IiwiaSI6IktUdXpyMjdOcXVabkpuWEQiLCJuIjoiRmlsZUsifQ==",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiRGlPQUg5YWUydXMzeURhVFRDZkpxUndkajV0djFZRlh5MEhxOEN6NlVVWUVROGxiOTNZZ01QeGpFelhrK1BCcUNGaHpGWnFBNDZjdnd3NkJDTVZSUVc2VlJJM2ZpSmd0RzNYRG00eHMiLCJpIjoiUUFXMFdyOHpjbWhlblowdCIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiUUdPbFh1dUhQMWNXTWZEUThzNWdBUnhRRDJIVjRsRFdaMTBYMzQzaFJmM0hJWDBLQVdnZTBhT0dXMzEreUoxNE8yR1RpN3lxaFJWcitpZEtHMXFHT3VPTDZDU1QzNVZTMkU0RGxEUnRaZ1k9IiwiaSI6InltQnlGL0o1bUE3K0lKSysiLCJuIjoiVmlraSJ9",
+    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiV3g4d20wWFV5ODkzRVYvTy9zM3lRSkRhZWNmb2JoVnNQWVI0Q0RvQkVRYmtYT09WWVVXSitRa2ZmN00yUHlQTHBBamhkOXlGZWdzK1dDSjF0Y3ZHSjlWNVlWUDRlZDYrSHhUSzBNbDFaQT09IiwiaSI6IjJ5eWZWSERmRHl3SHhPU04iLCJuIjoiRGF0YSJ9",
+    "fpkg_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiQ0pSMEg3N3pZZ0s3akh6RUhENm9WZ0ZSaFc5dEdUNWRRNmpzREl1NFJ2RGszWXQyR0dkdFQ1RU9XVUlTcTRzR3RMMjlPTGc5L0V0dEJZSlEyL3BOcEZ4VzkxWnBMQjNwUERGeTdJOHJoYjg9IiwiaSI6IjhQSDdQOVJJQjRUclZ4OHgiLCJuIjoiRmlsZUsifQ==",
+	"credits_files": "Rapunzel",
+    "credits_backport": "DecKerr97 GUI",
+    "how_to_play": "FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 12.xx, separated BackPorts Folder included. About FPKG: 5.xx BackPort already included on Base, separated 4.xx BackPort & Original Files PKG included, optional.",
+	"fpkg_size": "3GB",
+    "size": "6GB"
+  },
+  {
+    "title": "Gord Deluxe Edition",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Gord_DE.avif",
+    "tags": [
+      "PPSA11545",
+      "v01.002",
+      "USA",
+	  "DLCs Merged",
+      "4.xx BackPort"
+    ],
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiV3BjRWdvQ1FrZm90S2FiQlAxNVcrbHZqd1licVdEYWJnUEZ0bCtjV1pySDRWV2dBYktkTllBUWlKcE9oTkczZWx5Wmo4R1BrY3NDbDJsbytDSlppWllSaGd1MFBFNTRSRk80aWFIU1AiLCJpIjoiRCtJalpqTGpyaGJGUjlGZSIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiemZKbFB1UTBDdHk2bHVYZkdiN0tPZnNDeDlrWUdVVlVMelJyRTBQdjd1QjNOT1hHZis4czEwTmRuUytrcDVqTnhYd0x3OUoybTdwWElsNG9HeXo1WkhhckYxTytUWjdLUlZXNDdldWIyM1k9IiwiaSI6Ilhpb0tsUWtldGdNZ3NTSXYiLCJuIjoiVmlraSJ9",
+    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiQ2RzR0V1elRzOGxYQXZYbUVsMWw1SEU2RGNabHhVOXF6b1Z5WENRcjBoeStCQmQxdEFrWWdxSXpWSDkySElTVWlPeEcwelNRT2lwYXg1NG1DV1NGYjE1dlk5T0FFbTk3UlBvc3RidFR1QT09IiwiaSI6IjJJM0NqUmpPL3gzRFlEVTUiLCJuIjoiRGF0YSJ9",
+    "dump_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiVjhrZ1J2T01pVjY5TGVEb2J3MXRhbEltNTErL1R0dld5UXhvV2Qva29SZXo2cEFHcFlIZnptMnVpenludjVyZ3pOU1VVczNaamhFVmRmZkh0K2xuaUNQcllmbmJEckZaaUY4akdjSlcxRHM9IiwiaSI6IkY1QUNkUTdYSlhyd1pPZHUiLCJuIjoiRmlsZUsifQ==",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiU1RyY2lkMzdVOWJQdVRuSGZzQXhraGJyWk1kUVJ4aDJ2UG1rUytoSFdSYWNvMksvbDQ2NkM3QjhueTRXVGwrdEorRmo4WUdXR2VSQUZpblpkb2UwSlJWSWVsQWRSV2ZPWG9yZW1BVEYiLCJpIjoicW5EbXlsQ3ZCbVpNUnJRTiIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiMTU1ZmE0RGdBOHk4dys5di9uc05nRjBudFUxQit2WXpIY2ZFQnkxSERrYnJFNUFlQnB2SVJZLyttdDloelNNTTRzMVZGd01EZmlvNWQwV1F0VnU3ZVlhQVJJUUNtbTZRNGJwTlJuMm1Qb1k9IiwiaSI6ImhpWGl2ZmdSNDZLejZNK1QiLCJuIjoiVmlraSJ9",
+    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiZHZqZ0Mzbk5rMlB5dGpZS1RBYUdUb3pzMDZmbUd2bUNqUUYxcVpWRkxucldESE5zWXVBN3ViSFk3VmU0ZzVac3lSSUYyVkJidXQ0c2xHUExkbXYvaUtJdU9JZlltaFR6cE9icUpHM0M1QT09IiwiaSI6ImNrN2dxdUVnZmRnK0JBUC8iLCJuIjoiRGF0YSJ9",
+    "fpkg_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiemltZHVKS0NmRmJCdURJUyt0V0Nub3lzYXJyTEo1MEM4Q0xFMER6UDZoTVQ4d1RUZmQ3U0Z4MjhicXpmQ2UycFRiK1lRMnZCNmwxOWU1RFFyZjc0NDNHWGlSSzJvVmdCclJ1ODAxT215dTA9IiwiaSI6Ijg0cDhjdWZualY5dWNlZ3IiLCJuIjoiRmlsZUsifQ==",
+	"credits_files": "Rapunzel",
+    "credits_backport": "DecKerr97 GUI",
+    "credits_dlc": "Rapunzel",
+    "how_to_play": "FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 6.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+	"fpkg_size": "11GB",
+    "size": "21GB"
+  },
+  {
     "title": "ANOMALITH Deluxe Edition",
     "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/ANOMALITH_DE.avif",
     "tags": [
