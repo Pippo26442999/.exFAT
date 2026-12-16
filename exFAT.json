@@ -1,5 +1,53 @@
 [
   {
+    "title": "The Legend of Heroes Trails to Azure",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/The_Legend_of_Heroes_Trails_to_Azure.avif",
+    "tags": [
+      "PPSA36140",
+      "v01.002.005",
+      "JPN",
+      "4.xx BackPort"
+    ],
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoieDV3aXJWZzRDMUt6Y08wVTNhVXZMV0htOEkxYnJjc0prVy81U0NiN2NLNm9PRDlVYkE2TG9JL2lmcGlwNDVBaEVkeFdkMkVqQURFQ2wxQ2ZxTFdiSjhpOVozS1JFZGtRUVhqQ0E1Um0iLCJpIjoieXVGbDJFR3NDUUYrTitQSyIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiQUl2S05uSTFPVjNCUTBnNkp5K1I1MmxtejBJb1UyMHd3UVUxOUk5cmgyei9IM2dDMWRkek9KWXdPQWtQU21MeEpWQkJoUUdNWWJZV3ZLV1FXR2wxV29mc2EyN2cvYnNGdHlwMm1PMTNScnc9IiwiaSI6ImNFSkhoTTlNOFRwRGJTZWwiLCJuIjoiVmlraSJ9",
+    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoic3N4eTBtcjI5b1NCY1BUSk9LNDNCVHpaR1ozT2Q0V2FCMzVjNUxYVExpczQ2VHJscEF4K01qNnF0bVIwbUcrZ09Bbm5VZ0pRd0FLRllidHBRSFMwS2s5UENvUE5oSWZzaVhOeXY3bStkUT09IiwiaSI6IlAwejZzTTYyQjJHaTNPb2oiLCJuIjoiRGF0YSJ9",
+    "dump_vault": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoidldEcHlMU3NsUEI2dkYyN0ZJbnU2Q1RITFFWSEMyZ1JYT2llNkhBcXowSUdqUnRoK1prUDVjOENnNTl6UHV1bmFEaURtUFlPVTl1WGthUENVQWlSa1NycDdMT0hHLzRhZDMrenlaT2lwWWM9IiwiaSI6ImRIYjJmRlJnZFJlWHVhdGkiLCJuIjoiVmF1bHQifQ==",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiNWNKcXV2RGI3UlZxQklrRTJrekN5Mm1qTy80TEpnZ0VXazlheGN2ZXRzUFFLM2RmbjVQcjVjS1VlMXJ0NjBxYVAwR2FXYzQyOWpqcCtKUDNqOFdnUzN0VkRQdVZBcmtoenpxSkljc1kiLCJpIjoiaCtzdEVwMktXMG0yb1JLSCIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoianBxbEkrNEtaNy9WVDkyTmFzSkhnUlJjVjhkbXNwSmI3TDRHTmdrNFZFbzFiSyt2cU9pNUl2VitkSmQyeTQ0VGQrZW9GODdMM3lMdmRocXVQVXBXRnBNTFkzckRkU3p1amNMR3RIY1djNlU9IiwiaSI6IkRaVzdQampkRkNkZkQ5OE4iLCJuIjoiVmlraSJ9",
+    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiSCtlNTZWVThRWXUxM2k3S0xQNkphZzNmaldwcERYanVmYmdITXpEWFQrbnY0cUlrdDZtOGxZajNHd3BFcWFYeG5nK2dpeUdwaGVqK2NxNFlNRFZkQzdCQXJnM3RMUnp0NVpmeEJaK0x4QT09IiwiaSI6InRvV2ZsKys0OXhCS3RpS0EiLCJuIjoiRGF0YSJ9",
+    "fpkg_vault": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiUXNwSlhPa1AyZnF5cWlGSHNTMzNqUXlUZ3BNY09jRVFKNFdmRWMrTjVOWWYvQlh1dHgxM0hJQUcxa21nOEJibkpRWDJrc0dWM0w2dGY1QlJJWXdyMGxzRjdKVW9yY0k3VnFPNEw4VFhBaEE9IiwiaSI6IjdtdXVaNVI2Z1pRWFhTY0kiLCJuIjoiVmF1bHQifQ==",
+	"credits_files": "Xan",
+    "credits_backport": "DecKerr97 GUI",
+	"apr_emu": "on",
+    "how_to_play": "FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 12.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+	"fpkg_size": "6GB",
+    "size": "7GB"
+  },
+  {
+    "title": "Ancient Weapon Holly",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Ancient_Weapon_Holly.avif",
+    "tags": [
+      "PPSA18126",
+      "v01.200.002",
+      "JPN",
+      "4.xx BackPort"
+    ],
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiV3pZa0ViWWpqeWJxVHZ6aHFscVNtM01GQnJ2K2pxeWs5RmV0bVp1ZE43V3BBTU9adXVEOHFMUUd2TGkwV1VKWjhBWWFoWVd4U3NFUXI1V3pYamswMkJ4N2JVMFFBQ1g2WHJlemljck0iLCJpIjoiS0l4UWphbFhXUGF4bTF2NSIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoidEZVQ28vbXZsRlJuVGl1aS9GdWNtK05PMEZLMk12NTY5ZGRESGppd05YYmRUTmw0dzY0eWEzRzA4NEVNZ2RBc3NGcXBtbzM3N2ZBcFo1NnJLdkFpWXJWbnV5N2ZBUHFJcS8rTGJySGp6OTg9IiwiaSI6IkZWL0tYOHdjMzR6QngzbG0iLCJuIjoiVmlraSJ9",
+    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiQlNTWDB3T0FRRjQxTFhUVDRIUWlwbU9BYWF6bjNuajZnMnE5N3U5ZTJldS9YclUvdXVCZHVwcW9XWjBVZjlOaU1BY1VkT2liVFdFSG93eHdyZTMxRm5ZZ2RVYnpQTk9rVnVFZVhDQnNuZz09IiwiaSI6ImtsSGlzaEEwR0ptVDkwQ2YiLCJuIjoiRGF0YSJ9",
+    "dump_vault": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiSVYwaEh0a0FDZDYwZk83NzZUNEhEdElFUVhqUkUzdVoyZEpIbG9YR2NIYVRHdXpQWVRaTXdSeFJJMEVtcEdRWjhnbWM1K0xJSnZXUmhrdXV2Nmt3QmVUSkVpVEdSQVFNZzFLcEk4c3l6K1U9IiwiaSI6IkJMaTBTbDF0ZzlubVlsQ2ciLCJuIjoiVmF1bHQifQ==",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiL1ViVzVmRzgvTGVJOTFyZXlDOHNFZ0NqeS9hYWRmcEp3WTZMSGZDRVNsVWdXY3JRYlFCSWhLQ2VYeW40UCs1eC9kb0l0VGJmOVR6S2xNdS9GT1VMR1g0Wm9WQW40OW1lRWNGY2RQdGwiLCJpIjoiMVEycUlaU0JMR0lpNlcvNyIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiZWtpVy9uWVRjbzd1cytQM0VTSjFjMnMzRk9MVnljUGRoRzdWSnZBYlFGYlV1U1lDYWVxUFVVMWEzaElBenBERTE0Q2ppRFlNZ3FldjZOMWFPNjNuRWhCZVprVFJXQnhzcXF4MzhDSC9yN2s9IiwiaSI6Ilo3ME94RTAxeDZBU1p4L2UiLCJuIjoiVmlraSJ9",
+    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoibjFZU2p0STltRVMvZ2ZCdlYxaXh5TTFJd2J6LzQwQVlhYjhNcSswTnZ4UFZVOVZGU0wrWjJMRXFlTzJqWW9ha21WdjhsTE1UbUYvYUNXb2ZKWG1icUsrNGl0WGZKTmpyQlJPbHl2cmd0dz09IiwiaSI6InBhazJFVDMvUERxbU1YZFciLCJuIjoiRGF0YSJ9",
+    "fpkg_vault": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiS3JYaEgvenpHbWh6Q3hOTDNObXdvWUxMTkN0OUl2TU12VFN2ckxsYUd2dUtnR0VRZ3ZtbDlxYVJpY3lmb1c5cmNQQ0RFZC9acGQ1UUgrbnFLWWVjT1g1QTRmWll4V1BzaSs5eWE3bWd0SFk9IiwiaSI6IldzZmEybkFubTAxdERTYnciLCJuIjoiVmF1bHQifQ==",
+	"credits_files": "Rapunzel",
+    "credits_backport": "DecKerr97 GUI",
+	"apr_emu": "on",
+    "how_to_play": "FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 7.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+	"fpkg_size": "599MB",
+    "size": "681MB"
+  },
+  {
     "title": "Scholars Mate",
     "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Scholars_Mate.webp",
     "tags": [
