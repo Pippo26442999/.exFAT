@@ -1,5 +1,33 @@
 [
   {
+    "title": "Phantom Blade Zero Deluxe Edition",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Phantom_Blade_Zero_DE.avif",
+    "tags": [
+      "PPSA34579",
+      "v01.304.642",
+      "USA",
+	  "DLCs Merged",
+      "4.xx BackPort"
+    ],
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiM0hJc3h3blJsNFljYm1hWGI5d3A4TkE2ZUx6U3YyMjZ0RExtdWhaYWU3ZW94aGd1SnROZFpvaktWSDBIT2hZa3ZDeU9GYjBCM1kwRG9CQWlMdnlaYi9ydU8rQ09PY1V2Y2luOXpOQkJ0WkE9IiwiaSI6IlVwWVBTUlBjbXNmSCt4cWYiLCJuIjoiVmlraSJ9",
+    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoianZhZk55SVhZVEN6V0QzUENNVWtTWStVNjVoOTZmSUtRU0svVENTMDAzNmJWZ2laK0JPeWY3VkhuRCtWdGlqaGxTQmxOY2dZVlZFelpxTktCTmdwM0w2djBzMmZlZFo5ZU9acjBLanhOZz09IiwiaSI6Imh4ZVdIRnpIYjNuOXRZV0giLCJuIjoiRGF0YSJ9",
+    "dump_akia": "",
+    "dump_filek": "",
+    "fpkg_akia": "",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoic2FxUGhkS0hnS1l0Y0V1VVlkOWoyNXB3SUJycUYyck12cThBbGJZNXdaT21oVGl5MEt5c20yVzZ4RittdmJ5OElRRllHeWludEdVWDNJRFkzelJPclVoM3Zjem5xdHJyRVNoRDVTTUZMWUU9IiwiaSI6ImlvQ1BWMFhYTXBLVTBWbUIiLCJuIjoiVmlraSJ9",
+    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiOFpjWDVKbUI1Yk5LOFo0amlRaW1OK0tlR3VMRVo2OGJGN0dqdGtCOThCK1NaZHVQSTIzQ0lLUGtyVXJrSXowYm5aaEE0OFFKNUYzck02dHEwMFlpUTNiOFlwdjFPL0c2T3pYVDVPU0tDQT09IiwiaSI6IlB1QjVqbDdBaHp4SHNsQUMiLCJuIjoiRGF0YSJ9",
+    "fpkg_vault": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiZzNBa2FTR285MkpqQXhscVhoNXJSak43R2pWWFhMMkUxNHJ2eGxlNFZtQ3lZelJIVXBVWWt3K25jUUZ6UnJnR1ZOQ2tQbStWTm1URHdVczVraGpqUVI4QVpDaXhRMEpQUTZXTGNiS3M0Y3c9IiwiaSI6IndVVDNxNVF0WTVRRjhqSmQiLCJuIjoiVmF1bHQifQ==",
+    "fpkg_filek": "",
+	"credits_files": "High-Speed007",
+    "credits_backport": "DecKerr97",
+    "credits_dlc": "DecKerr97",
+	"apr_emu": "on",
+    "popular": "on",
+    "how_to_play": "FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPorts Folder included. About FPKG: 5.xx BackPort already included on Base, separated Pro Fix & Original Files PKG included, optional.",
+	"fpkg_size": "125GB",
+    "size": "125GB"
+  },
+  {
     "title": "The Legend of Heroes Trails to Azure",
     "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/The_Legend_of_Heroes_Trails_to_Azure.avif",
     "tags": [
