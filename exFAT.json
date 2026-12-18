@@ -1,5 +1,53 @@
 [
   {
+    "title": "The Legend of Heroes Trails from Zero",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/The_Legend_of_Heroes_Trails_from_Zero.avif",
+    "tags": [
+      "PPSA36136",
+      "v01.005.005",
+      "USA",
+      "4.xx BackPort"
+    ],
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiZGgxcHh4Syt2VzV4TXd6WU1BS21mV3BQbHhwUXErWDdBeTZQWkZtK2RUdDdoOUVIbnZRZ0MxZlo5MFlmYWsxak81Y091REc5cWpSaW91RGdlM3RVSmM1cHEwMERMQml3K3pWbjRKNUIiLCJpIjoicU8vYWJUNDRFZVZtcjl4TiIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiWGtrYVJxUFlyaUlmWmFSZVVZRi9lWC9VOC9MZFlMMGVZY2c5SjZZcGtVZ2E3QS9BTW5xZXA1S2JmOXpUL3I4L2RuVG5rOWFQcXFvaHZwcHZyTThJUmJTS0VtSmkzcFZxUUt2dmtyUjRwY3M9IiwiaSI6Im90b3pqOUtlOHFQb3l2STAiLCJuIjoiVmlraSJ9",
+    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiYzdhdnY0em1COXRRTWxRL2c2aTh1WDRnRmFKSWlKdWJKUlhhbXpxa0NuWXFNQWFIMFltV0pCSmsvblEyUTNIK2hLdDRpeFdzMUNOdFlaVWFPdUhNS1pKdVd6UTV6d2lrT2YvUVJ2by9sQT09IiwiaSI6InhmQXRWK0F1VzBYMU9idVkiLCJuIjoiRGF0YSJ9",
+    "dump_vault": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiSTZoUnFYN01VWFNRT0RLcFlDNFRNb3czRWtNVGRYK3RBMkNDdUJVVmh5dWlCVENRN3A2czhCemxtWTBZaXBQRnhOWHZRMTgwdkwwY2xxYkV0U01QZ21GbTBRWWJGTWNJRDBtMmd2OURTRnc9IiwiaSI6IlF4VXhUNUlZQkJ4VHlSMVAiLCJuIjoiVmF1bHQifQ==",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiQm1OaGM5YkZJcDZVU3JLMUxaUExhcDN4N1FNNm1PYzhxbFpEYXRneExON2V2TEpLaUJmb3Z4N2NZcWZYWGF5M2JXUU4xMVJqOXU0UmRabmtrS2ZlWlVBZkRjYXk4MWZaUVZMRFNITm0iLCJpIjoiVnFrVDVwUGR3NGFQb1d2YyIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoic3ZmT3VDQVNwUzlIQXhwZldaQ1NvcnB3Si9sR3ZkWXJCc0ZqZ2d0NlJleENkalNoeWlVRW5iRXpINktEMW04bzlkNzZCQWQ2OURuVmx1VzRuMzNpSDlQQjlKNDVobUhWNjZrcjVVNnZ5aUU9IiwiaSI6IkxLUEhXaitNSFFPaEhIRWMiLCJuIjoiVmlraSJ9",
+    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiWFdxT2RrZHdSM09hNU1CeTBmZ3hMSlpFS0FERzhlZysrRWp1b2h2dXowUURJQStvUHV5MmxYMWVxM0wxN1p5Sm1kcDBIaUZzeWpGVEFqSTBVOFFzdm9lSlRNK1hBekMzdEZoM2VvNEVqUT09IiwiaSI6IjNKWTFuT2dhUE44OTlnM2EiLCJuIjoiRGF0YSJ9",
+    "fpkg_vault": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiRDN1WVIyOUhMdXZKRXR6V2Q0VmFpaU5hQUtpTk9LTDVoZ3JLSEdIUE45WmVrcjQ5RktTRXA4elgzZnlwZk5Kcmwvd2JReDlyQWJqZ1ZVWTZleDBtL1lpWTdRQ29MVHpPWjhYWXptdUs1K3c9IiwiaSI6InIxUlZZWTJWc0VkZDJPajEiLCJuIjoiVmF1bHQifQ==",
+	"credits_files": "Xan",
+    "credits_backport": "DecKerr97 GUI",
+	"apr_emu": "on",
+    "how_to_play": "FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 12.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+	"fpkg_size": "3GB",
+    "size": "4GB"
+  },
+  {
+    "title": "Pure Pool Pro",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Pure_Pool_Pro.avif",
+    "tags": [
+      "PPSA28502",
+      "v01.011",
+      "EUR",
+      "4.xx BackPort"
+    ],
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiYjVsTmdGUXRaTEtsNEQ2eTlhYk1GSy83TTR2akdQckprZFA4ZDl6d3A1N2t6UU85OFQ0U092Q0cvVzdKR2J4UG9TcllVaTZFaXNMZFV6aDYxN1hjVE9xcm83UjUxS3ovNjJsTy9mRW0iLCJpIjoiOEZIL3pWQ2dCSlAyVmFLVyIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiZ2h4L0FjT2tEdUhmVGdpYm9lMjIxNDBka01Lb1dmZ3J0ZEFvSXlLOUVscnpleXNMT0ZrOXpvcHFOR0JvT0F0bWNPZ0t2Qjd1cnIyWGtzSGJPZGM3K1E4QzdQUllOdVVNOHplZzlBRlNPSXM9IiwiaSI6InE3akxyUTluTVMvN2loOGwiLCJuIjoiVmlraSJ9",
+    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoianlSdDlBNDF4d3AvazRKb28wdytudGZTMWhpS3IySVJwQzFNMVFsbi9jWUhzaC90S3YwcVJDQTFGSTRkVVZxREFwL1NHVTJoZGkvUlkyRmdWWDRkWkRNSXdCRFlSb0tBdUtuTExFZkNndz09IiwiaSI6Ik5TRERjM3lXSGNMMGxFVmMiLCJuIjoiRGF0YSJ9",
+    "dump_vault": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoidzMvcVN2KzJFNjMrRmNLSy9jRnVxNTRMV2FuM2Y0cFM2ZERKMEhCYyt0d0xjTGpSQnpaYUc2NnRrM3ZkK2lyTlB6R3ZqMXpyczdVaTA1VDZ2TEtSOWNaWEdEeWxjVU5QSEozeDBCSnFFWDA9IiwiaSI6ImFvcGoxL0ExR0VVZHQzeUwiLCJuIjoiVmF1bHQifQ==",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiMnBMMmhIMjM5RG9PVklTOExlUEhKUllRbU0yNWo5ay9XSzFnQ3VzSzh2UFFOWCtYRHREMmJySVgweTQ4R0hYNXBjUEJuaTVuSXFwSEhXaklzN0JuaEpVRVNnU0lVSVVZam8vVy9wMUwiLCJpIjoia0wvOVl3L2R1ejlDQ09hciIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiS2VveVNkeVFqNHdScUFMazdxMkdXbWovcFNMQmtYSUFYcytOMHhVRlowZ1I2blI1QWI0L0hGejErNFhCc2llWFV2L2hOZ0dzbitDQVBXZitrd3NRNHBia3N6QXZOa1lwWW1vdkFjK2FrN0U9IiwiaSI6Ijg2dHU3WlpQMFMxK2RETU0iLCJuIjoiVmlraSJ9",
+    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoicFB2bWxVRFBBWmlsb1oxbHZVRE5vV0J4dU9ZajYveG1vMnE5NnU2ajFhUDZtdFFPYzhnQTJFUjFmcXdlbHVaRWVxREQxa1ZleUJyZEIrdVp6YlZ6UDZpYXFvRnJjRzh2NVJOdnZwMnY1UT09IiwiaSI6Im8wNStUWHFWamN0L1d4ZmUiLCJuIjoiRGF0YSJ9",
+    "fpkg_vault": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiVXlKRXJyM3VTdU5tb2czN1JUcThINGt3N2NucDJkQUZ0V3o3U2hrL0dweUtmY2s5b1NVT1EzdlIvL0pNT2xRcW15bldRSFZwTEFKOXpmUStVamFtbW9xYVdmUzJrc2RqMUlQVFB2STU5SjQ9IiwiaSI6InFiZ1ExS3owVnU5S1ZKQTMiLCJuIjoiVmF1bHQifQ==",
+	"credits_files": "b0mba1992",
+    "credits_backport": "DecKerr97",
+	"apr_emu": "on",
+    "how_to_play": "FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 4.xx, BackPort already included. About FPKG: BackPort already included on Base.",
+	"fpkg_size": "10GB",
+    "size": "48GB"
+  },
+  {
     "title": "Phantom Blade Zero Deluxe Edition",
     "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Phantom_Blade_Zero_DE.avif",
     "tags": [
