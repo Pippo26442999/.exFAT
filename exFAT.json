@@ -1,5 +1,51 @@
 [
   {
+    "title": "Gear Club Unlimited 3",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Gear_Club_Unlimited_3.avif",
+    "tags": [
+      "PPSA33917",
+      "v01.001",
+      "EUR",
+      "4.xx BackPort"
+    ],
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoidU1jWHgrK3F4M1BObjRHZHRmT1BPN2hqYkhzK2pzcWlWclhMWW5BOUdvbUh1RkdXWFhkNWxybUpGWHdTVzlIOWF3RHo2dTE3czh0TEdQQm9zbmdDQ3cxWVI2TkhUM1ZRN0cxdVFnRGQiLCJpIjoiTFlQTmY5TU9kWTRCTFVkUSIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiY1BMM0t0TWNudUxud3p0b01MbWk3Y2NyODVXUXQwa3F5emxtMVJsUmw2bVNxRElWa0JFd2VmN2h6OU0xRm80Z1lzZFVPRWc2VWlpVE5Cai9qeDEzV3pLOTFlVVRiVFN4bXlHTmhwdm81S3c9IiwiaSI6InNsUVdsem81M0dST3dSYkkiLCJuIjoiVmlraSJ9",
+    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiZkNFVFhheGludHp0czVZUVhUcmo1SXVmVWhmZE5DRjdLdFZjN3h1ZERSWW51MS9LS0dIZXQ5cGlCb3ZhcUlOd2VmekZ2TVkxSWZIOGxzSzBCYndyelMxRkF1UzhxVG5EYUEreEYvZGdMdz09IiwiaSI6ImtMWFF0TG8zeWEyQVpoN3QiLCJuIjoiRGF0YSJ9",
+    "dump_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiSkVSek9kQzYvL0dRY09xUHg1Z05kQ0NudVlmcWRDb0lqYlpPeDVHSkRBVVpOS2hqMWUvc1o0YTFuWjNxak02QUc5YkFRL2pZY2t3T0lSanZTYWNTQ2RDT3Y1ZE5jRC93VUN0T25QV09LRFk9IiwiaSI6IkVwOVRwTXRGTUs4L2V6aTUiLCJuIjoiRmlsZUsifQ==",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiWUltWkxmejZhSlhZSVlITmxoM2JuZGFBdy9BUUR6UW5ucS9XSHlJSHNXTGlaQnNycStuc3pNVXU1VWZJL1IrRXZZbzVwd1NlN1lYNjdTdzJMV2JqVExhY29CZWRUYmJxbnJjL3VSY1UiLCJpIjoiS0ZSaTJWTEhWcm5IbG5kSiIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiMTU0Q2Z4K3VncUJmekd0UmZWZHQxRnZWM0NUV3JxMS9TVUxPMnlGSC9ReWIvOEs0RU9Tcno5NTBUVHYzWVdUVFNlazdXU3owZmJ6dExPOUxyK0NmUUZlWjc4cy9KU25uWlEwZkR0c0tzT3c9IiwiaSI6ImRjZWQ4bjFscllSNVREdjIiLCJuIjoiVmlraSJ9",
+    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiMlRBMEt4eEQvOGZMemlieGRLRnN4NmtlRnhSL0gyVkYxZEJXc29nM0dkRXJ1ekgxQWpIMkNIaVBPNVBiZVJGcUNxOUFwOStQcXlRVlN0TlVrU2hMQjhsYjIzK0RTS0RPWDVoVkFrazIrdz09IiwiaSI6InZMYjJsUjlBZ0hOZEFrTm8iLCJuIjoiRGF0YSJ9",
+    "fpkg_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoibUlXb0E3bmZNbksyRTU2Y1NTT3Urb01adTVpQXBDampEdUtNeUFybHkvd3dpMW8yQzJ5VWJYNWJVUjFYeExtL0ZyalR4Y2YxR3dkbVFCSXozYWtXam9pMTNuZmJjbTg5NWJxSEQyTDlhOWc9IiwiaSI6IllwTnhQS3NWL1ZBSFNRNnQiLCJuIjoiRmlsZUsifQ==",
+	"credits_files": "High-Speed007",
+    "credits_backport": "DecKerr97 GUI",
+    "how_to_play": "FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 13.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Pro Fix & Original Files PKG included, optional.",
+	"fpkg_size": "24GB",
+    "size": "48GB"
+  },
+  {
+    "title": "Cricket 26",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Cricket_26.jpg",
+    "tags": [
+      "PPSA28053",
+      "v01.070",
+      "EUR",
+      "4.xx BackPort"
+    ],
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiVlZFK1FBRFArWnpTdStCaVdvRkZYckRSVWxhcnhkb0dhL0JwVFB5ZmN2MUJpTU1lcUpRaGwrY1pYTUhac2R3cjN5WFJJWHczcE9pbG90d2dxalFCdVNkSUNLb25sWGdxTjJtQjN3QmciLCJpIjoibUJkT2lYdVRKWitOd0VydyIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiM3NCVFMrenJoR1k5R1A3MDBXeEo4TWRibGRiOFJGQThyNDlnUVhldzdpQUdtUE5Iek5kWkVYVnRsMS9TM1R1aitaNTZVUmYvQzhWTzhXVS82NVZlQ2tiV0YvTWhCOHgwdGg0Z3hhYi81ZVk9IiwiaSI6IlNRemJkc2pRUmRqSmx1aU0iLCJuIjoiVmlraSJ9",
+    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiWkx5YlM2NFdVdzlzQ2JoSVJJanJDT2c0aWVJS1B5NnVYKzBnUzcvWWFBMnFyTTRBTlEwTDZaR25MQmc4bk9BZTlyNFF0ZzlncmZDYmhtWW95Y2t0YlhBN08zVXJnaHZWVCs3Nk1kUERiQT09IiwiaSI6ImsyUEsrS0p5QVlycVF2bmMiLCJuIjoiRGF0YSJ9",
+    "dump_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiellZQ1BEMUhhUHdaZExZdEhaUklnU1BjZVdnYXpQU2hBd0xPOFhFanVGMEU2c1FOcXNtZ0Zhd2lhWWJMZTJkMmMxUVZ5USt4R0xybGtFeEY1VlVBSmQwc3duRTF6VGMrdUNmWm1lN3pwUTQ9IiwiaSI6InBCRCs2RTZnZkVEYno4OEEiLCJuIjoiRmlsZUsifQ==",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoidXZWcDJ1RHJBa1F2OXhjS1hDUTBxaXNQMVVudWJSYzlPM1dTUUc1WVlzaHRzbXVxUWNwSGxxeEJjS1crdXo0cDN2cEcrZ1V3SjJwZWI5U3lISDVPangrU2dGdDZ2VHVoY3dBZ1IrTFEiLCJpIjoibDRPT3ZkQm1VMkJxRG9XOCIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiU3VrQUVYbVZOTWxaMUMyb3BvSEo3NTM5Um9vbmFwbXk4L0RxRGNPV2kwd0JQZ05oTFZiczB1cUk5ak8wdm9zbGg2K3lHMS9YK2ZMRVRQaUZSMVgwS3hzM2tHcXNlY215eEhPb3RuMndNRlU9IiwiaSI6IllBTDFkUTZoOEYrMkNqckIiLCJuIjoiVmlraSJ9",
+    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiQm5YNWZqdzFldEtiYkF6cDJUclNvbUdOdU1hU0liZHlGMFpoVnFOMXMyVVp6My9CT0MzVnNOeWkzcmlBMmRuMkx4MThEYm42THV1dFljanRJZHd5bUhLanV6Yi9BMVpsbjhyeHFCdU02dz09IiwiaSI6ImlBSnVyQ2tQcE5vaWxVUDYiLCJuIjoiRGF0YSJ9",
+    "fpkg_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiM211SDVMaDRyL055alBkU2QrZTdMRlJld0svTjRKN1g2N284YlQzNUxtandXRk9TZm01WlU3cU1lZ00xVWNmS0RtdHorQ2lJbjZYQ2taa0R6d3Vvdzc0TGZhVURNTlFDY3RITkd5aEZWc0E9IiwiaSI6IlFzd3NUVjRGZ0V6bVp6REIiLCJuIjoiRmlsZUsifQ==",
+    "credits_files": "iumerarmaghan",
+    "credits_backport": "DecKerr97 GUI",
+    "how_to_play": "FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 4.xx, BackPort already included. About FPKG: BackPort already included on Base.",
+	"fpkg_size": "56GB",
+    "size": "174GB"
+  },
+  {
     "title": "Portrait of a Torn",
     "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Portrait_of_a_Torn.avif",
     "tags": [
