@@ -60,6 +60,81 @@ let isLoading = true;
 let pegasusDecryptCache = new Map();
 let cachedAprEmuFiles = null;
 
+// ============================================================
+// ❄️ SNOW MODE (solo neve bianca, 1 dic – 6 gen)
+// ============================================================
+function isChristmasTime() {
+    const now = new Date();
+    const month = now.getMonth();
+    const day = now.getDate();
+    if (month === 11 && day >= 1) return true;
+    if (month === 0 && day <= 6) return true;
+    return false;
+}
+
+// 0 = automatico (segue le date)
+// 1 = forza ON
+// -1 = forza OFF
+const SNOW_OVERRIDE = 0;
+
+function isSnowEnabled() {
+    if (SNOW_OVERRIDE === 1) return true;
+    if (SNOW_OVERRIDE === -1) return false;
+    return isChristmasTime();
+}
+
+function setupChristmasMode() {
+    if (!isSnowEnabled()) {
+        console.log('❄️ Snow mode: OFF');
+        return;
+    }
+    console.log('❄️ Snow mode: ON');
+    createSnowfall();
+}
+
+function createSnowfall() {
+    const canvas = document.createElement('canvas');
+    canvas.id = 'snow-canvas';
+    canvas.style.cssText = 'position:fixed; top:0; left:0; width:100%; height:100%; pointer-events:none; z-index:1; opacity:0.55;';
+    document.body.appendChild(canvas);
+    const ctx = canvas.getContext('2d');
+    let flakes = [];
+    let w, h;
+    function resize() { w = canvas.width = window.innerWidth; h = canvas.height = window.innerHeight; }
+    resize();
+    window.addEventListener('resize', resize);
+    function makeFlake() {
+        return {
+            x: Math.random() * w,
+            y: Math.random() * h,
+            r: Math.random() * 2.4 + 1.2,       // ← fiocchi più grandini (1.2–3.6)
+            speed: Math.random() * 1.1 + 0.5,
+            drift: Math.random() * 0.5 - 0.25,
+            opacity: Math.random() * 0.5 + 0.3,
+            sway: Math.random() * Math.PI * 2
+        };
+    }
+    for (let i = 0; i < 70; i++) flakes.push(makeFlake());
+    let t = 0;
+    function draw() {
+        ctx.clearRect(0, 0, w, h);
+        t += 0.008;
+        flakes.forEach(f => {
+            ctx.beginPath();
+            ctx.arc(f.x + Math.sin(t + f.sway) * 6, f.y, f.r, 0, Math.PI * 2);
+            ctx.fillStyle = `rgba(255,255,255,${f.opacity})`;
+            ctx.fill();
+            f.y += f.speed;
+            f.x += f.drift;
+            if (f.y > h + 5) { f.y = -5; f.x = Math.random() * w; }
+            if (f.x > w + 5) f.x = -5;
+            if (f.x < -5) f.x = w + 5;
+        });
+        requestAnimationFrame(draw);
+    }
+    draw();
+}
+
 // ============================================================================
 // Pegasus decrypt acceleration: IndexedDB persistent cache + Web Worker pool
 // ============================================================================
@@ -2153,6 +2228,7 @@ async function init() {
     setupToolModal();
     setupPageJump();
     setupAprEmuModal();
+	setupChristmasMode(); 
     
     const navLogo = document.getElementById('navLogo');
     if (navLogo) navLogo.addEventListener('click', () => scrollToTop(true));

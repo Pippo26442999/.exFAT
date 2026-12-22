@@ -2595,6 +2595,10 @@
     0%, 100% { opacity: 0.3; transform: translate(-50%, -50%) scale(1); }
     50% { opacity: 0.5; transform: translate(-50%, -50%) scale(1.1); }
 }
+        @keyframes imagePulse {
+            0%, 100% { opacity: 0.3; transform: translate(-50%, -50%) scale(1); }
+            50% { opacity: 0.5; transform: translate(-50%, -50%) scale(1.1); }
+        }
     </style>
 </head>
 <body>
@@ -2642,6 +2646,7 @@
                     <div class="option" data-value="7">7.xx</div><div class="option" data-value="8">8.xx</div>
                     <div class="option" data-value="9">9.xx</div><div class="option" data-value="10">10.xx</div>
                     <div class="option" data-value="11">11.xx</div><div class="option" data-value="12">12.xx</div>
+                    <div class="option" data-value="13">13.xx</div><div class="option" data-value="14">14.xx</div>
                 </div>
                 <input type="hidden" id="fw-filter" value="99">
             </div>
@@ -2662,18 +2667,6 @@
                 </div>
                 <input type="hidden" id="sort-filter" value="default">
             </div>
-            
-            <div class="custom-dropdown" id="tool-dropdown">
-                <div class="dropdown-trigger">
-                    <span id="tool-current">Tool</span>
-                    <span class="arrow">▼</span>
-                </div>
-                <div class="dropdown-options" id="tool-options">
-                    <div class="option" data-value="pegasus-dl">🐴 pegasus-dl</div>
-                    <div class="option" data-value="exfat-ripper">⚡ exFAT-Ripper</div>
-                    <div class="option" data-value="spectrum">🌈 Spectrum Library</div>
-                </div>
-            </div>
 
             <div class="nav-item" id="faq-link">FAQ</div>
             <div class="nav-item" id="dmca-link">DMCA</div>
@@ -2693,7 +2686,6 @@
     <div class="mobile-menu-panel" id="mobileMenuPanel">
         <div class="mobile-menu-item" data-action="search">🔍 Search</div>
         <div class="mobile-menu-item" data-action="random">🎲 Random Game</div>
-        <div class="mobile-menu-item" data-action="tool">🔧 Tool</div>
         <div class="mobile-menu-item dmca" data-action="dmca">⚠️ DMCA</div>
         <div class="mobile-menu-item faq-mobile">❓ FAQ</div>
         <a href="https://t.me/+fkqbayWD0K1iYmE0" target="_blank" rel="noopener noreferrer" class="mobile-tg-btn">
@@ -2714,6 +2706,7 @@
                     <div class="option" data-value="7">7.xx</div><div class="option" data-value="8">8.xx</div>
                     <div class="option" data-value="9">9.xx</div><div class="option" data-value="10">10.xx</div>
                     <div class="option" data-value="11">11.xx</div><div class="option" data-value="12">12.xx</div>
+                    <div class="option" data-value="13">13.xx</div><div class="option" data-value="14">14.xx</div>
                 </div>
                 <input type="hidden" id="mobile-fw-filter" value="99">
             </div>
@@ -2734,19 +2727,6 @@
                     <div class="option" data-value="size-desc">📦 Size ↓</div>
                 </div>
                 <input type="hidden" id="mobile-sort-filter" value="default">
-            </div>
-        </div>
-        <div class="mobile-fw-selector" style="margin-top: 10px;">
-            <div class="custom-dropdown" id="mobile-tool-dropdown">
-                <div class="dropdown-trigger">
-                    <span id="mobile-tool-current">🛠️ Tool</span>
-                    <span class="arrow">▼</span>
-                </div>
-                <div class="dropdown-options" id="mobile-tool-options">
-                    <div class="option" data-value="pegasus-dl">🐴 pegasus-dl</div>
-                    <div class="option" data-value="exfat-ripper">⚡ exFAT-Ripper</div>
-                    <div class="option" data-value="spectrum">🌈 Spectrum Library</div>
-                </div>
             </div>
         </div>
         <a href="https://ko-fi.com/pippo26442999" target="_blank" class="mobile-kofi-btn"><img src="https://storage.ko-fi.com/cdn/cup-border.png" alt="Ko-fi">Support on Ko-fi</a>
