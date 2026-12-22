@@ -19,6 +19,7 @@
 	"credits_files": "High-Speed007",
     "credits_backport": "DecKerr97 GUI",
     "how_to_play": "FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 13.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Pro Fix & Original Files PKG included, optional.",
+	"apr_emu": "on",
 	"fpkg_size": "24GB",
     "size": "48GB"
   },
@@ -42,6 +43,8 @@
     "credits_files": "iumerarmaghan",
     "credits_backport": "DecKerr97 GUI",
     "how_to_play": "FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 4.xx, BackPort already included. About FPKG: BackPort already included on Base.",
+	"apr_emu": "on",
+    "popular": "on",
 	"fpkg_size": "56GB",
     "size": "174GB"
   },
