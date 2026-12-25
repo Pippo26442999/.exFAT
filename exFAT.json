@@ -1,5 +1,54 @@
 [
   {
+    "title": "Vampire The Masquerade Bloodlines 2 Premium Edition",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Vampire_The_Masquerade_Bloodlines_2_PE.avif",
+    "tags": [
+      "PPSA15185",
+      "v01.000.016",
+      "EUR",
+	  "DLCs Merged",
+      "4.xx BackPort"
+    ],
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiNEJjdGp4dEk0ZnhXdE16T2lsMWJSYmhUMS9HVnhLNnViYWhQMFpZZGM4MnQwc2t6UTVndlI4Y0V3bkV6WTduZUoxbVFIL1F6YlNqNlhNL29SaUo5SUJCZWR3a3JNVmNvOGMvb0tOWm4iLCJpIjoiOHprRnZtNXBNd2FRZ1ZPdyIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoibTJQU1FTdXI4dmdGb0djNkdsQWxrRkRmMTY4eGVnQnZUWDJjdjVVR1FYRFVNdVRzNTRrbDM3UlM3bkJwZUJaaFRMUTBtZWJ2bVhtT0Y5L0NyR1d5bFl3Q3VBUlNabnJzeTF2MVk1bDRRd3c9IiwiaSI6Ik1talNSaDJtWkpCNFluMlEiLCJuIjoiVmlraSJ9",
+    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiMFhuUzc4a3hsR0ZiUG9CcHFOeWt3UVBjV2czWGFXdnpOb2NpNTJEem5XMkFyN3NCTStGSWJEUEJrM1Qwb0hjR2dUa21PcXk1M3dmZXBNV0N0TjMyRSs4RXNzeTBMcXBrTFVLNGhJWVZNZz09IiwiaSI6Im5SRFNSaUdGVXdpRUxjbWQiLCJuIjoiRGF0YSJ9",
+    "dump_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiWDA1V1l5aW1vb29pdXowWUJSYkw3Q1k1SUUxMS9xSW50UmI2Zm5wNHdqU1NiUElCQWI2ZGhGejFkaENJSys5RmI4Qk9rOWhpaElWNDl0ZUR2bm5odGtPUmlWQ2F6TVJKblRhd3lSREtGWms9IiwiaSI6InRKbGhaZitjUUd0Ky9UMEMiLCJuIjoiRmlsZUsifQ==",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiekExT3lHcHFqWWtvdkRZQVRCQ2FJMTJDbWhldWpLd3FvMzlJcWN5a0JXWlBiMngvandySnpsclNseDlqcmI3V0xQUkoxVXlCK1hFaWxPaHlQRlZsNGl6RVRNT2RSOS8zSWNFOVE1QVciLCJpIjoiOW02bWdwaHVmSmZveVM2TSIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoia1F6WHo2VDZzc3BjZlhIRE1WVlFYRjRFR1NDTmlWV3JxRFJYWlhzWjJyN1ovVlFBZ3ptcVRFZ2dTOEJoSmtxZ0ZtQzhNRUpaWnhoUHI5UjJIZ29Ha1N4VlhlNVR2ckc4VHZqSzZCamN1c289IiwiaSI6IkNrRGZJOHFtNHA4cVByb3ciLCJuIjoiVmlraSJ9",
+    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiT1owWFhtbzZZYVpwUG9zMkZsWlp2RFBKd201WXl6YnIwd1FMVXNMR1c5TUVZVzdxQU04M3VLVjlDMTh0R3B4eUZGTWNic002UTFvcEp0UUZRaDNCU3A4czJwVG9nekozZjM5TU1ZbzdFUT09IiwiaSI6Ijc5NmVZTkYzNXNZVU9LWUQiLCJuIjoiRGF0YSJ9",
+    "fpkg_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoia1ZnSmhja05nbjFFZEtmWU03d0pqdjdIajJiMGFaZWh2TFlXOVhjeFZvR25vemQ0TklnTDh4YVlNclpJUUh4anN0OGpYR0wranRaeFB2ZWwxME81QXlhUTg2UDlmWnQ0TzBrVElIVzJJdTA9IiwiaSI6IjJKdXdMS0tZT1hmYWwwdksiLCJuIjoiRmlsZUsifQ==","credits_files": "Drakull_real",
+	"credits_dlc": "Pippo",
+	"credits_backport": "DecKerr97 GUI",
+    "how_to_play": "FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+	"apr_emu": "on",
+	"fpkg_size": "19GB",
+    "size": "20GB"
+  },
+  {
+    "title": "Nickelodeon Extreme Tennis Next",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Nickelodeon_Extreme_Tennis_Next.avif",
+    "tags": [
+      "PPSA34342",
+      "v01.001",
+      "EUR",
+      "4.xx BackPort"
+    ],
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoibE5FU1JBa2hNeGgrSmRIRDNrWHYyZHBkUjBjOG5xUHYrV2V6eWE4RDA4S3RXeGdaZVBobVN0RjB3R3ZseXZmbEM5TVFLRlpvZ1NxcHRPRHVsN3R4VkZGQzl1N1dlNEJxbUVZZ0xERUIiLCJpIjoieWFkRkFXYVI3LzBHWU52diIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiVkVGUUhtbFk5RHBqYzlFWmNsc3dlY0ZMZXN4bERPdTBhM2FnMitHSHhKSFNOZ0JuOEcrN1VBL3NFN0ZYTVFUZVptVDdXYmVpOUJWMkx0WWJ5SUtIbC9iRmgyd3EyTUlqMGN0bU1ZMG9TbVk9IiwiaSI6IjBQMFpuNytYR281M2c3UHgiLCJuIjoiVmlraSJ9",
+    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiTklqc08rMmtzeTZGZVZWSEgzYTAwVFRUdksxTGVSUHoxdVg4amhmVlZSaG1SdGJmcXQ2Ky9US3BrelltaForeGtqK1d5V2N6ckRLRWVWY0FYaXBFQ2dTaG40SWpFUVlmTE8yM3Vma0dHdz09IiwiaSI6InRodWIweGJIOXFEand4d2YiLCJuIjoiRGF0YSJ9",
+    "dump_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoicElBVy91LzJWa2RvWjczeXJGRVFFRStkRkV1eVZMVTVJczNSaUh2NEVGT3o0SjBtUk9yTFNCMFNiRlF6NHFHalhtRlg4R2k1Tll6b204ckhRTFBHWGdKOS85OVNNODk3WFRzZVdPeWFtNFE9IiwiaSI6IjcyMWl0WFdFUFluRjErSisiLCJuIjoiRmlsZUsifQ==",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiWnJvTWE2QmdBWVhTQ3Nvam9yS0duLzVaLzA2cHlaWkxDd2ZzeU1RRHptNFRxMGdyVzhwNFdJUjlydHFmS1hYMkt1TDBMOUhncGNnMzQ4WStQVTV1RFNobnRKYlNQTXFaOXd0TUkrS0UiLCJpIjoieE03enlFTzUybVJRcGtNNyIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiZDN5MmRmckhBU1pRVUI1VUw2SHNYTXQzdFBxWmo1V3lKQTNOdytKVnZZWnRZaE13NFI5MkhiNUNacDZ0dVhXcUcvVVR5Y3JMSDZTaWhlTXVQQlFmR2FZMkRmOVZMYzRVZHRZY0pjNGFnQWs9IiwiaSI6InhXalVKVFBMSk12RnZaNjQiLCJuIjoiVmlraSJ9",
+    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoicndNUFRWN2Y2SGFBVytac2hnblRYd253ekdFd2xiUzNKVUo3a3BxKy8zQ3haeU1hSTQxN1lFSVBMMW5qd1Nzako2WjZHSTI1M1ZkVjdxSVJaanZ2a3ZVR0RELzBqRTU1YzBDNjBLcjhPUT09IiwiaSI6Imh0bmMzSCtaK0dxY3RxemsiLCJuIjoiRGF0YSJ9",
+    "fpkg_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiVWIwTndIZXhSYzQ3NFUvMkhNQ0twbTIyRnhjWGRiSVZPSHExL1VtNzBZblhSaHRtMDJTaFlHSHRvWHVRblhqb1BwRGhMSGxGbGZIUlZuTE9QMW9ORVpXZC9qV1NOWDVlbHh5UnkwNGhPYVU9IiwiaSI6IkZVZkd6Wmo3TkJsY0FXQjAiLCJuIjoiRmlsZUsifQ==",
+	"credits_files": "Rapunzel",
+    "credits_backport": "DecKerr97",
+    "how_to_play": "FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+	"apr_emu": "on",
+	"fpkg_size": "2GB",
+    "size": "3GB"
+  },
+  {
     "title": "Assassins Creed Shadows Premium Edition",
     "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Assassins_Creed_Shadows_PE.avif",
     "tags": [
@@ -140,7 +189,7 @@
     "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiU3VrQUVYbVZOTWxaMUMyb3BvSEo3NTM5Um9vbmFwbXk4L0RxRGNPV2kwd0JQZ05oTFZiczB1cUk5ak8wdm9zbGg2K3lHMS9YK2ZMRVRQaUZSMVgwS3hzM2tHcXNlY215eEhPb3RuMndNRlU9IiwiaSI6IllBTDFkUTZoOEYrMkNqckIiLCJuIjoiVmlraSJ9",
     "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiQm5YNWZqdzFldEtiYkF6cDJUclNvbUdOdU1hU0liZHlGMFpoVnFOMXMyVVp6My9CT0MzVnNOeWkzcmlBMmRuMkx4MThEYm42THV1dFljanRJZHd5bUhLanV6Yi9BMVpsbjhyeHFCdU02dz09IiwiaSI6ImlBSnVyQ2tQcE5vaWxVUDYiLCJuIjoiRGF0YSJ9",
     "fpkg_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiM211SDVMaDRyL055alBkU2QrZTdMRlJld0svTjRKN1g2N284YlQzNUxtandXRk9TZm01WlU3cU1lZ00xVWNmS0RtdHorQ2lJbjZYQ2taa0R6d3Vvdzc0TGZhVURNTlFDY3RITkd5aEZWc0E9IiwiaSI6IlFzd3NUVjRGZ0V6bVp6REIiLCJuIjoiRmlsZUsifQ==",
-    "credits_files": "iumerarmaghan",
+    "credits_files": "iumerarmaghan & Modded_Lonewolf",
     "credits_backport": "DecKerr97 GUI",
     "how_to_play": "FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 4.xx, BackPort already included. About FPKG: BackPort already included on Base.",
 	"apr_emu": "on",
