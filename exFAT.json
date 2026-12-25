@@ -1,5 +1,31 @@
 [
   {
+    "title": "Call of Duty Modern Warfare 4",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Call_of_Duty_MW4.avif",
+    "tags": [
+      "PPSA01649",
+      "v01.113",
+      "USA",
+      "4.xx BackPort"
+    ],
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoieUd1T1EwRmViektRb0h3YTFuVjNoa0NwMmpqOFRoUVQ2MllqYkphUTNxMEIrM0dXOHYxQjlNelBVWldLaDMzVURpMGw4VXZsL3lFamRpVHlXKzZTN0dJWHRGeTdnRW9xd0NwSEtlR0ciLCJpIjoiZzBBWWNncGdZWXdNNUNZdCIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoicU54aHRCVHVBQ243RWN4Y0srQ2FTMW5oN1lBc1hVNVpDNUNTYTdPUWpYTGJsYVdvQ0R4Z2h1S1NwVHlWQjZ5V1k4c3JnNlFVYTN1WUpBR2JRZStEZUxBTlFuWkdtQXMyUTBUaWdyczVRM2c9IiwiaSI6InhsWFI3WHordzQySGQraGsiLCJuIjoiVmlraSJ9",
+    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiS3RDTnZVcmhLZ2xOSXFTRFF1d0JDS3pGZjhRZzQ5cEZBamdWWm83OWJMaERHTkU4Z0g2Si8wSUJvalVmU2s2S0xzSGRFQXMwSGtxUEh2RTk2dURJZWJ6cFR2clJTMjIzbFhlTWpiVGNZZz09IiwiaSI6InBsU2l3SlFmVmJEQzM2LysiLCJuIjoiRGF0YSJ9",
+    "dump_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiNy8vS2VsZWwvYUVPTzdVaFFkNnJTRVljRE1iTUMzb1VKMXJzaTRyczllaDdrdjBoTDFKY2MxSkN5Ni8wd0NhY0lXRGNYOS80R1hiMG1JWkZQTG1lM1RJZExnRFdRSFdEQjZvZjBVeWl0YzA9IiwiaSI6IjBWeXp1WkNtdlJyaE9oOEYiLCJuIjoiRmlsZUsifQ==",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoieUc3Z1lkRGErWDZ0czRkaVBJVEw3bVd1alNFQmwxWk81dXN5cVFTRUI0K2MzNnNoQXV0QSs2L25rVks4UHR1SUh2VDA2ajZoWk96Q0sxWjR2RjFTRy9laGN0NHZkRUl5NFZHalVUTkwiLCJpIjoiS0tOVm04aEo1bmQ3enJzaiIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiSjk5K0swcjBlc1dLQWJ1YzlLWnBRTWtGVnNQVXd3Vy9yeVhvU044YmF0MlhXUWR4NTA2T2tuaU9WdUwyV3NqVjZDQ0pLdDZ5MnNMRHpzWDh2dHZSU3JSRm1zazZ6eDhqSE1ScDUwcEljRDg9IiwiaSI6IitzZjR6eFIvNTIzV0hJVisiLCJuIjoiVmlraSJ9",
+    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiN1YvMng4MUhScGJROUtLRmpid1h3R3Mrb2U3WnRUeW1JWWwwdFN6U0NEWEFzNm9CZE16ZVk4bGpnRlBNVnFjYzUrOVBYeG50a0ZndGVyaGVjSVdNT0RHTTQwa2xBblZvM2lrSGhGdklRdz09IiwiaSI6InQ1aG95WG80MG5iVjhUdngiLCJuIjoiRGF0YSJ9",
+    "fpkg_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiY2dTdGhYOEMvRE9MckkyS2lOWlZRM1NpaHVvK3Z3TU5OYUwybExoSUFrckVSb0hlVFhKeHNORkpOM09vcFNtd0pVYnFtVlYyQTErRlVlL21pcVlQaGIrY2pNWjBwcU5Na2NEcU1zOUV4c0E9IiwiaSI6IldMM0syOThRdzAzayttZ2YiLCJuIjoiRmlsZUsifQ==",
+	"credits_files": "High-Speed007 & PSVIETHOA & scbae80",
+    "credits_dlc": "High-Speed007 & PSVIETHOA",
+    "credits_backport": "DecKerr97",
+	"apr_emu": "on",
+    "popular": "on",
+    "how_to_play": "Note: Campaign Only. All Langs added. FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 13.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Pro Fix & Original Files PKG included, optional.",
+	"fpkg_size": "77GB",
+    "size": "141GB"
+  },
+  {
     "title": "Vampire The Masquerade Bloodlines 2 Premium Edition",
     "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Vampire_The_Masquerade_Bloodlines_2_PE.avif",
     "tags": [
@@ -317,32 +343,6 @@
     "popular": "on",
 	"fpkg_size": "199GB",
     "size": "580GB"
-  },
-  {
-    "title": "Call of Duty Modern Warfare 4",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Call_of_Duty_MW4.avif",
-    "tags": [
-      "PPSA01649",
-      "v01.113",
-      "USA",
-      "4.xx BackPort"
-    ],
-    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiVFJJTzVuNTIwVzhxL2hKRHRaaEcrR0ZnWnpGUThFUEY4WDVoYVdZUGlaVkVlZGRwNkVISmRnWlYxbEI4NEd1ZmxyeHlMQzhqYWRleHl4OVNwRndxMWhqOFRjYnFUYVR6dWJwM2FRL20iLCJpIjoiZHpxeDczUVV0c2lGZWtVQSIsIm4iOiJBa2lhIn0=",
-    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiMllFUTU1SlEzM1R1VS8yMDh1QWtEalBRMWVhNUFRT2wzZWdvT21iQXRGeS8vMTJmcmtselNKTUEvQXNsaGN6amFiOHl3YnV2dDgvWjRiOWZYL0lTZ0t3MUliZWZuS2RqSE5xNE5qZW9ObUE9IiwiaSI6ImpNUm9kVHFkMUplMC83dngiLCJuIjoiVmlraSJ9",
-    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiQ1JiSjE0eHFTWVZPem1XUmIyVllRdFhpQnhyRGZZVnp3K1BScjZ3N1grZjk4TjJpTXNuVWhsekcwNGozRW5Nb0w1TjdPcXpXM0JwUFpIT0FXbDBvbm5aNWh3UFBuLzJkWVU2QjFNZUhLUT09IiwiaSI6Ik5SMG1Dall3QlF4Ylh0NFEiLCJuIjoiRGF0YSJ9",
-    "dump_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoia29mMzNnQ1B6SC80cUNYRmhEa09Tdk8xQnJSa3BTTStjZEptczVNSlYzQ3RGSCt4aVYweG8xUVo5S3E3bm41eUdKNzZGVHhKa1lpVmc0YkRYMFdpbXg4YkVJTGVTdWJ2L3Z4bnZ1SEN0RjA9IiwiaSI6IkVZQzB3MnNjOEVnS2lyYnciLCJuIjoiRmlsZUsifQ==",
-    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiQXA2VzBxOTJ6RHYyVGhxdnpOVG5XZU1XRHRWRng5M2pQWVdOTFpGcUNCMlRQcFN5eUpzRkdBRkR1cnc5ajJ2MDZhVnkyV0FKQ05iRDU1S05DWUM2Y1NUcmZFdmJONDBzR1pZSHcrRngiLCJpIjoiWmdHTGJqenlSUG5hREllaCIsIm4iOiJBa2lhIn0=",
-    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiZ1NybkpJei9Dd3lBSEJZU3o5SWhmU1FyMDZhWkl4L1lid3RaRS8yOUliT05VOElJTUZXQ1N0V285U2NvdGQrZktYZFNZR0xNdS9UbkFXanN0Yk5CWHZxQnFkSnZBaEQ2cWd3MVFqM0RjaXc9IiwiaSI6IkRWZmYyQklwMnBpUlFsY0wiLCJuIjoiVmlraSJ9",
-    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiL0pjdXRGdVRjdlpRcUZORVlLbzNoY09lZmpmamFyeVliL3IyNEFRc1hoV2JuSisrT0x0MlJHY1BBVjMrU1RGZTlyS3pnMWdpQTRTM2ZBUEpwVmdPdm5BNlBMMFJQQ3dVMUxtajd5SXFaUT09IiwiaSI6IjZSY0NnWW9zdlpzbERSNHIiLCJuIjoiRGF0YSJ9",
-    "fpkg_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoieWw5dEZzbzN1cjlNRzlYUWE3ZDVORzd6MTB1azZJaXNYaTBLYTZCSjJGQytYb25xWW0wQy9iRFVhS1NrNmlMSzM0TjROeXV0VXUwSGVqUGJOS1hIK01nb01Vcmx1WVVQdkMrdXhqSFUrcm89IiwiaSI6Im9oYnFHNWZ5dzdidEdiNGIiLCJuIjoiRmlsZUsifQ==",
-	"credits_files": "High-Speed007 & PSVIETHOA",
-    "credits_dlc": "High-Speed007 & PSVIETHOA",
-    "credits_backport": "DecKerr97",
-	"apr_emu": "on",
-    "popular": "on",
-    "how_to_play": "Note: Campaign Only. FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 13.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Pro Fix & Original Files PKG included, optional.",
-	"fpkg_size": "67GB",
-    "size": "127GB"
   },
   {
     "title": "The Legend of Heroes Trails from Zero",
