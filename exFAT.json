@@ -1,5 +1,53 @@
 [
   {
+    "title": "Ereban Shadow Legacy",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Ereban_Shadow_Legacy.avif",
+    "tags": [
+      "PPSA33221",
+      "v01.000",
+      "EUR",
+      "4.xx BackPort"
+    ],
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiMDZma0hQOThWYVNIQXJBOVJya2pOS25MR1lZNngwL3pDcGQ2d2V4SXg2STJueC9RSi9ZOWpPWEZZcklXNDQxcE1iREgwZHFYT3pPdXZaczFvcHE1ZTlWamx4WFFXd3ZvSXhFTm13dHFDOW89IiwiaSI6IkdlZUFkMWxYTHk3MmE4UE0iLCJuIjoiVmlraSJ9",
+    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiM3pTWjhRaXozYzNOSngxTSs3ZytidkNFY1BOUEVHSkVHTy9iK2RiZGd2Zkw0anFJc3dMZ0sxbWk4RVBWNDFiRWhQSGFiSENMUXFNbUsxbHZ2Rm9JY1JLYjZYRkovdzQwbDJzN3FFc3NNZz09IiwiaSI6InlBS1dlMHhQaU91RFN6ME0iLCJuIjoiRGF0YSJ9",
+    "dump_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiNjVlZTJFRkN6QVJIT0tWOFVnREpMR2FhRzQ5RnQrZDBtK0cvaU0rUk10M2pndzNldlp0ODZRcFMyaU1hK054bWl3bkdzaG1rSWxzWFJzYkNpTXZPN29JdUxNU1RzR3pSd3lXNlRLVzRHTW89IiwiaSI6IllNUmkwV0RTT2VhN3VIOHIiLCJuIjoiRmlsZUsifQ==",
+    "dump_vault": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiNmpJL2FtUDZEZTgyOWhaRmVFNVJtNkdZWlQwMk81dCtUaUU1a2lwbk1YY1c4TkVRV2thcEhOdFptbnNjOEZCeWZVMmlmaWZMSi9FcjZRY2NBWmJTNWhmenNlWnFnUStaRWVXQXpKUWJ4dzA9IiwiaSI6Ink0NUZLMnRJRk16R3IydmIiLCJuIjoiVmF1bHQifQ==",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiTlZSUVZhNTVnNXlKbU1LSXhxN1c5bm5LSjdvTyttRFVLWjd2R0N5UDVMQ3BSdUEwbUtvWXIvcXpFVTBha1BOQmJQcnlSZWFaWVBkdXFaQndLRUVqNi9jaE9obnZPbE82aWowc2ZjbU9Ea2s9IiwiaSI6Ik42bjFNY3VRajMxcmF2RXEiLCJuIjoiVmlraSJ9",
+    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiR0ovK1FYQjhwMkloNDN1ZTM1Sjl1aWJNV2Vzd2R1TUpZaWk0Zm52S1BaSytSR05ORFhrK1JvdjZTR2FFZFZmSXI3RGREdHJMZUtOVWJQMGs4c2R0UVFDT3Z0U2F2dkxKVms0WXZEcFhWdz09IiwiaSI6IitCak9pcmovTzhGa0J3TVkiLCJuIjoiRGF0YSJ9",
+    "fpkg_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoibEY2dmlsQ2EwSXJTZlBIRzFHM0dpMTh3UlVVVlIycHJaVnBxUmlUYkUvV1Q4TVJjMGhBU1VERTh2OTFUekJaNG9PM0p4dHd2NmJMOFN3dExvbktDdVRoZkxNMmlkcWpodjVjcDgrRzBBbm89IiwiaSI6IndrZWE3VmIyOXdxQ1o0NmYiLCJuIjoiRmlsZUsifQ==",
+    "fpkg_vault": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoibmVNZmhnaXREMENvcVJMWmtmNFRXeEkrbmhJbjRrcWxVV3pKeUNzT1hjV0cyL3p5bmNrd3piUzcxZk1qc0ZJekJlb0tXdUc0ai8yOFg2dFdUUGxTNjBDMWJsN0xJYncvWmZoMXplNENLdHM9IiwiaSI6InRCSENEUUJrVExxMnVBSHEiLCJuIjoiVmF1bHQifQ==",
+	"credits_files": "Rapunzel",
+    "credits_backport": "DecKerr97 GUI",
+	"apr_emu": "on",
+    "how_to_play": "FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+	"fpkg_size": "6GB",
+    "size": "14GB"
+  },
+  {
+    "title": "Harry Potter Quidditch Champions",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Harry_Potter_Quidditch_Champions.avif",
+    "tags": [
+      "PPSA05834",
+      "v01.000.010",
+      "USA",
+      "4.xx BackPort"
+    ],
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiU0FJdkF3eStNa1JBeDZyaHRHTTVBelNPS0M5WTZRRkdTYVhoYXZLclQwNU92bHZRdmJITUE0bmVwM09kQ0RtUWNkL2NmMVhLTklOMGxFczhFclNmNVNJcGZiRzJqVGw5NVlsSk9lbVBySTg9IiwiaSI6IjFsK1ZKV0RzOCt4UHlVbzciLCJuIjoiVmlraSJ9",
+    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiZzNUemdxQmdLRFE0dmhQSVZ2MEEra1NXdUlGdHNTUFVadUVSM1VIa2ZBajdLN0d3ZE9BVXNmdmRqa29zelJINEtVWU12b0VvNEVBWUlJUUpvZW9vWVNxVlFvQ1JTZTY5Y25FeXpnR3hpQT09IiwiaSI6Ijd3bWJaM05XRkdGV1U3TTEiLCJuIjoiRGF0YSJ9",
+    "dump_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiTUpZTHovTkVYM05zbDBBWUNTbGxTMmh3UENVMWxYSy9HZW1QbmFZZndVd3BUL0dQSXN0M2ovUmt2REhRSzhkMmE1UmIzN1hueGxPSVZrTzZ1djF3YnJHWDR2YkxSM0dMczhRNXpab3Z4RUU9IiwiaSI6IldLTXpuQ1Vpd3k2eVZkY2wiLCJuIjoiRmlsZUsifQ==",
+    "dump_vault": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiTW1QZlNuK2h4Yi91MVlpOHdUbWg5QXZTSU1uY25pN2tYU0xnaTRsNFM0ZFQ0QUt4TkU4Nzg3Y2xjWklqVFVISUdYYnlUSDJSUjNveWtEeVZTekp3QkFOQ3VhYWVTU01IL1NXYlBvZlFsZlk9IiwiaSI6Im1MSGhrUml1bWErU1RIalUiLCJuIjoiVmF1bHQifQ==",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiVmIxSHJyNHQwRVNjU09yT3pKZ1d4ekFWbGNHSDFiKzEyNDE3VmlKMkpKeEkybXhvc2ZIbm0zY2VWWWc2aDZnTWg4QUNNVWU5Ym5NREJWTmFpVUJJV2ZBcGhHSUQyQWdleTFHcE1pTDlLeTQ9IiwiaSI6IlBDTCtvci91Q1FWVUJRQTIiLCJuIjoiVmlraSJ9",
+    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiWHRkWnpnR1J6T25OVUZ3VmkrRjFEYUVCcWNicWhldmptMkVJc3hJTjJkYVRNdFZDeS9RMEVWMGtwMzQ5UFNFaU1YaUs1b0JPeGIyamZRYzJDbzc0cUt5NGVGdWdoN3c4cHRoWEFoUFN5QT09IiwiaSI6Im56bGFFZVdnNHJ1bnlhbGgiLCJuIjoiRGF0YSJ9",
+    "fpkg_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiMW1iTzlESDhzaGwzWkVwNFJSMUEwdGU5UUN3RDk5c1VJVHBnRXd2WmgxODRrMzJZYmk0bjV5aHFmVGJFVEh0RkcvK3hEWXloUVFzWHBaVFl5bUpNbzFDWUFpS0VjbGt5L2Z1RDlOUWF0bnc9IiwiaSI6IjJza3NpcnE5VldXSGVmTGUiLCJuIjoiRmlsZUsifQ==",
+    "fpkg_vault": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiR0x2YzZFSG91Q0h2ZmNhRCtaTDBiRGJqNytEL0ZyUmE2L015WjV4YkEwa2xvVUlseWtOUU0zSnBYTTJYWEJEcjVJYkdld1R4OUtnWE14UUhpRDV3K09ZMHlNNmhpOWVuLzBhMmJXTEx5OUU9IiwiaSI6ImdsVGQzb2hJN24wSlNDV3IiLCJuIjoiVmF1bHQifQ==",
+	"credits_files": "Modded Lonewolf",
+    "credits_backport": "DecKerr97 GUI",
+	"apr_emu": "on",
+    "how_to_play": "FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 9.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+	"fpkg_size": "13GB",
+    "size": "30GB"
+  },
+  {
     "title": "Call of Duty Modern Warfare 4",
     "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Call_of_Duty_MW4.avif",
     "tags": [
