@@ -1,5 +1,32 @@
 [
   {
+    "title": "Crimson Desert Enhanced Deluxe Edition",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Crimson_Desert_Enhanced_DE.avif",
+    "tags": [
+      "PPSA25286",
+      "v01.000.828",
+      "USA",
+	  "DLCs Merged",
+      "4.xx BackPort"
+    ],
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiZHJqZ252aHRicW5ZWXlRTVQrWXJ5V2tOU0hNc2ZOSjFncmhtMmV0eFUyY2dPZzlyVzBVcDU1QWwrQ2dBc0VQZ2orRDhISjFTV3ZpM3dNMys3bFF5b3hrdGZkSjhjK3Q5TEl4SDlWQVMiLCJpIjoiQUNydHdUMnVsV1U1VUlwRyIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoibE94ZFJyamhWVnJWKzZWYnJhTUM2eHR3dkNCTjZsNTdtUmJPSUNBUzI1Y1RUQk5KdDQvcmZJekFaaVk2alVTUmwvc3M5TTlSR3FyanJWanV5SmZEYnFPRVdNWGlVWUxGWmx5RW1VdnRlN0E9IiwiaSI6ImRYakthN1U2N3JOSHlsbFYiLCJuIjoiVmlraSJ9",
+    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiWHN0clFZMXFoWk1lWlg3NElEaEpOc05obDUvOVUya1kvRU1ZR2NTVnF3ZTFKNCt5NXh6NU9BNGdYU1NKNmZla1lSWHBkcUtjWGdWV2h5OUhkMTAvNk9ZeDNzNk5HVURoa0h4elJRUEI2QT09IiwiaSI6IjQ4dmR0QkV5MERRamFmRGMiLCJuIjoiRGF0YSJ9",
+    "dump_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiaFgvOTcrbXlDZ0twOWtIcE1sSVB5L2UrNEt0ZnZ0NFhBbXRqeVpqeXVDOEtHUFV0Y09BNXhPK3dQR2hxRGZIbVhDQVdjMFoxWWYyUG5qekNtK1RHTU81SVdLMkp1ZHg5RFVNaVNaUzdaVTA9IiwiaSI6IlB0WERldndoekd0bXQ0aWMiLCJuIjoiRmlsZUsifQ==",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiQitYNWwvcXdWdXR6VjA3TWdBTzNtQzJUVTRNdGxHbWp2b2NDUHFUTlAwQUF2Y0Z1eHF4SlloMTJCWTBpVkhtNjJTODJqSko0NHZWMzdYaHBoQTl6VktUNFZWUlRzaWFveVJEY2U5QTkiLCJpIjoiOE5kWEJpYnJKZVhhc0VYUyIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiNHVDdkFqVTBYenQxMkw3TURzTjQ1WkdtNUdaUXY4QlRuVExQT29YV0xpNlVkcmNNdGtXVnMzZmI5S29UTVlaVXFBQWpLaUpSRXNQbkd0Mk5UQXE4RWwvTExLblY1TW9iRjNoWHBtKzQ5TWs9IiwiaSI6ImdiV1RQR3RIaVpINEF4cmwiLCJuIjoiVmlraSJ9",
+    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoibERlN3pvbkxrRDkwTEVYMHMvU1VvbDBuNExVNFYrVFVNREFncWtaTVlRV1pSUjZWWjhrWEU4Ti9YUFNKNVFjL05YU2RWMFNRQWtjdTIvNXROclk5Y2pnYzBwNzdEQnl2d2hjVHZQRUVXZz09IiwiaSI6IlVBd1JTQW9wRHdqMEZUUHMiLCJuIjoiRGF0YSJ9",
+    "fpkg_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiY0RUQjF1d2hVL1BXdVVjYnAxQWpZR01RaUtWSFYxKzFWTVVuSDhtYmM5S2F1QmdJSU1jVW5NVVhXa2tJdlhGUXZURjA2NGl6dTFEUkl2cktYejNaYVNtMW9pYnlMQkNSWWZCWDdzY1h2eWc9IiwiaSI6IlJEZ3JYZEltbG5weXJWR0MiLCJuIjoiRmlsZUsifQ==",
+	"credits_files": "b0mba1992",
+    "credits_backport": "DecKerr97",
+    "credits_dlc": "b0mba1992",
+    "how_to_play": "FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPorts Folder included. About FPKG: BackPort already included on Base, separated Pro Fix & Original Files PKG included, optional.",
+	"apr_emu": "on",
+    "popular": "on",
+	"fpkg_size": "114GB",
+    "size": "234GB"
+  },
+  {
     "title": "The Witcher 3 Wild Hunt Remastered",
     "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/The_Witcher_3_Wild_Hunt_Remastered.avif",
     "tags": [
@@ -4519,31 +4546,6 @@
     "apr_emu": "on",
     "fpkg_size": "16GB",
     "size": "37GB"
-  },
-  {
-    "title": "Crimson Desert Enhanced",
-    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_2/Crimson_Desert_Enhanced.avif",
-    "tags": [
-      "PPSA25286",
-      "v01.000.568",
-      "USA",
-      "4.xx BackPort"
-    ],
-    "dump_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoieGxCRXFJbGtVQVB1Nm90Ti9HU3JMYmlSQkZHR0M0VjUvQVh3WTdma0RvT0xVRjRic2lUb25KUWZrYTBwRDY4aFNYbkg1ekpDQWd1WlB0aDBLdklSYUpQTGE1UU43Wk1iV2E0TmkybUJIQT09IiwiaSI6IlhrR05KWlB4SzB5SUswRGwiLCJuIjoiRGF0YSJ9",
-    "dump_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiSUpvUVVwWXg2cHlkbW9YYWsvYnFSZDNrQzZrUEZDZ0tzNTF4MFNoTnd1MU1FSnNUSkZxVW9xTVlWOWp3c3RrNDhjVUNmRE5FYTlzOERmMW5FQXdsMVdHVWF0djdIb2tHcWY4ZFJCMytyYm89IiwiaSI6IlFUU21KakJwcDAvMFhlK20iLCJuIjoiRmlsZUsifQ==",
-    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiRExmZ3BOcEtlS3pnQVBSdGpTNmRWcU5ub0xEYjI2eDZ4ODVxcllhUGtnVk9GcEJCNXZuZzIwaVVrTEpCWlhuY1Ava1JyZWZ4Qkg2bXhNZVFRemlPSkcrYU5zWHE2MkpiZ2EzMittKzEiLCJpIjoiQVdrd05GVGIxY2xHK1FwQyIsIm4iOiJBa2lhIn0=",
-    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiaHhCVXBwZk9SWkZqeVg1OHBSZEc3enVIdUszOU1SeWVZdG9XcFhoOFZJV0I1NTRjMVFwa2JmNm10ekVoZ2hJVUljWFBpTFlQWUFicFZKR2svL3Fob0JFYUZOdmJ3bTA5UzRMVWZ1UGN4MEU9IiwiaSI6InpLYWNIZ1BHWDVxN3cydWUiLCJuIjoiVmlraSJ9",
-    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiZitRblczNXc2RGR0bVZWRW9UbmNtTUZkN0VRTXVYYk9SNEM4SnpNMlpWVDBMRm1CNjVBSGtUeGpMcityZnp3Z1FBemNNMjRuTzRZc3FTM1Z1aVRYSUxXVE5kVFdLNCtpSThNQWlmeEkiLCJpIjoiTXM1ZzRveGgzbndkZVdTViIsIm4iOiJBa2lhIn0=",
-    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiL1A2Y0o4YWU1NDZmdXBYUFB0eGNMalUvcHIydkFDZkhMUVVZakZqN3RCVFpBYWltMVhCVGs1aitSRytaR2lNWlJFRUFUNXB1YlUwTlNUR1MxU2tJTCtiaWcwMG90akJsdFlsWnRXQ0pyMmM9IiwiaSI6ImlCUU1xTGh0WWdoWXY5ZU0iLCJuIjoiVmlraSJ9",
-    "fpkg_data": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoib0c2c0lBMHJPZjZwdDdvejFZSTJsS0tMVVREMXlLTnJTTGQ4d01LZnNZUkVKU2UwZzVndWZISmhxb1ZvT3RBUFV3aEdoLy9LK0pMYktpVkhEUjh3WUxWRlgvSm0yaEdSaUw4Tk5XL2ZGQT09IiwiaSI6ImUyT216Z0taUlZsWWV5cHgiLCJuIjoiRGF0YSJ9",
-    "fpkg_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiSE9XaGJ4RUI5Mkt4Y3RDUkQ0bXBVWmRPUFFhYXVSUk1KTjdJWjRqYllKN0VIbkRNc2ZRUytrWmtDam1CcE42eExMSXY0eFprQlhoUEMvc1pINHo4OTNLUnBxRllEaXg4bUY3Y1lQMXE4SFk9IiwiaSI6IlVzRnhMOS8zNFBjZnpxM1AiLCJuIjoiRmlsZUsifQ==",
-    "credits_files": "DecKerr97 & L3G3ND44",
-    "credits_backport": "DecKerr97 & L3G3ND44 & Dmitry",
-    "how_to_play": "FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPorts Folder included. About FPKG: BackPort already included on Base (Fixed for 4.xx), separated Original Files PKG included.",
-    "apr_emu": "on",
-    "popular": "on",
-    "fpkg_size": "94GB",
-    "size": "190GB"
   },
   {
     "title": "Sudden Strike 5 Deluxe Edition",
