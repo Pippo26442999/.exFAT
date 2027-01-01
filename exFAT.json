@@ -1,5 +1,101 @@
 [
   {
+    "title": "Metro 2033 Enhanced",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Metro_2033_Enhanced.avif",
+    "tags": [
+      "PPSA38292",
+      "v01.000",
+      "EUR",
+      "4.xx BackPort"
+    ],
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiMHdQWXY5K04xNXFFR2tvNUhVSVNFeEw1dGZCVmFSR1NMa0JTMjFlYkxIOFluWFB4TDgwenRESytibjQ2NFFINHNDY0NOVlpZZTJybEN0Q2x0MnFvc0VESFFOaHhOem1FREJMUlJFaUciLCJpIjoiWkhFY3JoZ0ZDTVRaaDRkaSIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiSGFNWTZndFU0dDM2V2MrVkNmTlVJNzNDVUNGV3hkR0pObWhrSytydFpZUnVyV3RlRE43aytuaEJDVVZpT21zYy9Lc3dSZ0dJNlhvUVFDa3hpRXVsTGVuczFhcGtIeUxoK3YxNE9OS3lUTU09IiwiaSI6ImVhM0t4a2IvTklhQzFjRGgiLCJuIjoiVmlraSJ9",
+    "dump_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiTGlqNmlBa3g5cDYzWmFqN0kvcEI2c2twQVM3bHFnZWhHdmFrdVZBa29XZ295MVhwWVNZTDBIcXJQaHA4azk3WVN6eDIvVVRrTkVLRHBvRWFpNDhta292b1VBbjliY3lWbFA3YkdpTElKcTA9IiwiaSI6InhRTEdCNmZHRThnYjVGYisiLCJuIjoiRmlsZUsifQ==",
+    "dump_vault": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiZGFjVWZKZnB2bkZkQVNESGtaR2x0d0xkbDd4cnB5NHlnai9mVG55ZktodWk3bld1SkhYNnpBNjFQODBuKzVkTzJzN005aHUxZWxEZklMcmozdHpHdzNzMHJ2Rm5OMU8zQmp3Z3p4V3dqeFE9IiwiaSI6ImVoa2ZiRWg2T0pNbXIxNy8iLCJuIjoiVmF1bHQifQ==",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiNk40NWNVb0tkY0pnTFF0STZFbHJUbjJyakQwY29SL3hyckcxZk91WktwcEUrUFo3UkhkY2M1aE1DUnZJM1ZrTFp6a3hJQ0xKdnZQcTJJQ2pETmdyeXYzV3ZXdmZ5U0dlS2NXaEZGeHIiLCJpIjoidTFaK2JDSnBWTEpFYVZIVCIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoieHR0S0N5OFNpRXZ1cTl5UXhtYU5pRnI0V3ZGNG52OGhHakcvMWZseGRac0NsNjhyWVhwdUtyNDNsaGhnT0djZHdIQnphcTI2MHF2Z1BsbStWcEdpdFBwQW1KNFVrbVZYSzQ4WVB4RU02Tzg9IiwiaSI6IkJhcGpJb3V6aGV3N2tNb2ciLCJuIjoiVmlraSJ9",
+    "fpkg_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiM3dUdjV0SWRZWHdNMVI3cEh0THlKSFJCdjNlS1RGcVRDem1vNDJaSHpsbWNUeWh3azRHR01ad2ZtZjNrcWlBdVIzU0Z5RFRqR0ZabCs0OFdMQ0tic0Nyd09BZHJwOFYvYW5XKzZqTk9USzA9IiwiaSI6ImwvZmlrczBwOVJISkVVcVgiLCJuIjoiRmlsZUsifQ==",
+    "fpkg_vault": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiRGdKSy9sYWZmcVFSN1JsdU1OcU9NTUwvQ2U0TWJJS3kzakgvVHZUVU8yMGRhTTljTk9RSXdkc3hkNVB4QlFhNUNpOUYzNitTWlovWEJ4K0xkSXBXRTV3RlZuRFltdlVGL0pqbFRxdXdEM2c9IiwiaSI6IlBUWktnT1luc3JsbDdFRjQiLCJuIjoiVmF1bHQifQ==",
+	"credits_files": "RuScene",
+    "credits_backport": "DecKerr97",
+    "how_to_play": "FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 13.xx, separated BackPorts Folder included. About FPKG: BackPort already included on Base, separated Pro Fix & Original Files PKG included, optional.",
+	"apr_emu": "on",
+	"fpkg_size": "13GB",
+    "size": "18GB"
+  },
+  {
+    "title": "Metro Last Light Enhanced",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Metro_Last_Light_Enhanced.avif",
+    "tags": [
+      "PPSA38240",
+      "v01.000",
+      "EUR",
+      "4.xx BackPort"
+    ],
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiZmZwejRTS2lpMVRzNlZGMFp2NmFTVG5MUGVWaTdxcmxycGpNNXdEYmdza3FQR2U0N1VhMmRWV004RDlOTnI5anRkeUhhVjdOQzVwVkZNcmVnZ3pzTWtxOEVhaW03Ym9VZndtVmFoUW8iLCJpIjoibmJNbnJYMnVHVjh4cHNRNCIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiTFlncURXV0c0VnBCYThKMlU5Q29uY2lNRElKdEpOTndmU2ZjcjB6Z2kyWjM5ZlJLRUE0OEorUDFYejJFSjMzeVVnNE0xSTBsY3duZHhYSk9hQU9IbWVPSjZVZlZwbHNsclZtNm1OK3JsZTQ9IiwiaSI6IjQzaHBSREdBRVRCVW5veGIiLCJuIjoiVmlraSJ9",
+    "dump_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoidnY4ZjVhVi9YMk9nbjRiaUlUK2s5elp3N0J4bC8vNk9OTGVCd0JSVG1mS0c4UTJuZWdyQ3ljMUVNUHNmZ3ppM2NYQjNuM25XdjJxVnE0dHJJME5vVU01ZTJFU21rSHB1TVZOZEd5aXR1bWs9IiwiaSI6IlhkdElVelNlalRXd3BjTHUiLCJuIjoiRmlsZUsifQ==",
+    "dump_vault": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiWlJwTEEyKzNzdlh0K0pkSzV3SjRQV0tDUjJtaTRwaUR5b3lSYVNCbzcydWZPVk15OGtObVVJMTF5emhhYTIwejBwRWJqaE1laDVENkZSMWluUW9ER2NibjBrb3Z6VmZEcGVQSkozUTJacE09IiwiaSI6InJoa0h1NGk1b0VlQ25ZdXYiLCJuIjoiVmF1bHQifQ==",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoidnhzQzVQY1h3ZWs5S20vMUUzeDN4eDZJNmlSNVdvNzdLdDQrVmRGNkUxakc3T25XRXNZMERMU2JMd1hyRjl1QmZ2RHgvejFtd3lqYWl0cHNtaU9XMTZ1ZFY3c0syVGZDaUI2QUJyZ0giLCJpIjoibWNuRUtyM2VySjdlbnpsMSIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiUWlMWUR1VlJSd20yMjkrL3lySERGbUh4ek53bkVlSGxLS3hvODU5ODdxeURlS2RJSlQ4aG5ZYUFsdm1wU1Vtc1E0cEp6ZnBBTlNhZ1hmRGZIcHlGSUlPOEN3VTVMejNSajN3R3BHaHhaS289IiwiaSI6IllWTW15VDRNQlNCejUrU1oiLCJuIjoiVmlraSJ9",
+    "fpkg_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiVFdCY3dsL1NFYVJjY3Y4bzlaL3V6Z2R4bG54R3NDQ3BVQ0c2VjIyanVmcWtvZFVxd1VpWUpQOGt3ekY1dkZ1b0h3OHROMDBnRVlKNGhMUElMZ3VJSFdwVWVyN2tyNG9WaitQTWpaWlM0Qms9IiwiaSI6InVsV0RRdEdEMTZUaGNROFgiLCJuIjoiRmlsZUsifQ==",
+    "fpkg_vault": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiNDdhMGdxdm5Sd2NsSk9FOTdwOVJxYkpNMldyUklMaVFZUlVvb1NyUENNNFVtWGM5dnpaVkRySHIzUzI4OWh2NU5JRXpZYXNrNHg4UFZYL2IrcThYd1FoUDZ6ZmMyaWMyckMyTTEzZzV6OFk9IiwiaSI6IkFxb2FpbU0vOG5PendxOEkiLCJuIjoiVmF1bHQifQ==",
+	"credits_files": "RuScene",
+    "credits_backport": "DecKerr97",
+    "how_to_play": "FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 13.xx, separated BackPorts Folder included. About FPKG: BackPort already included on Base, separated Pro Fix & Original Files PKG included, optional.",
+	"apr_emu": "on",
+	"fpkg_size": "14GB",
+    "size": "20GB"
+  },
+  {
+    "title": "DreamWorks Gabbys Dollhouse Ready to Party",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/DreamWorks_Gabbys_Dollhouse_Ready_to_Party.avif",
+    "tags": [
+      "PPSA26016",
+      "v01.003",
+      "ASIA",
+      "4.xx BackPort"
+    ],
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiNExMVGhQMzVZcWY4UmtUNzBxVmpaQ3kxTnFPNGZGajVJZVd5TlNkTDMxTVZOdlRGQUkzYjdlbDluNFVwWkRvUThSK2ZnT0Y0eFk2VVAvalBLYzJFbTBoWVNvR2djdVA3cnZMYlVJOXMiLCJpIjoiQWFBT0h4MnlYR0ZoRnVTMiIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiN3RMZU91ZjQzY2Z2RmJ5MWZkVW0wK2U5ZEt2WG4wSzB1OWZJWWxIN3RxUzN5R1BNTmZOd0JHNGZ6SU1BcDZ0WDRWc3FpYmYxalNBZlQvb2lGdjBnSFBrT2pwL1BJZzZXYjdzYTkvZ2xRZGM9IiwiaSI6IlFpV1VSWmI2citFdlNLZTAiLCJuIjoiVmlraSJ9",
+    "dump_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiTlhZMnJUQnJuMFUzZk1IUEFkenFWb3dXZk9OVHFsQnBOOFpJTURkUjVRTVhqZEg0TTJxaGMrVWtsSXJ1Y2JQUWdvTHgzcXFYMElqUW1MVDhSckVvZE42anVpL3JnODBRa3FPZXZQY0hHelU9IiwiaSI6IjlyZW9vQ0hXb1pHelVKOC8iLCJuIjoiRmlsZUsifQ==",
+    "dump_vault": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoieXJXZ3F0aUV5QUk3R3d4cVprWnRjaXZ4MXNtT0hFS1FCTi8rUHl3cjBjSWpkZkh3dEkxVUxaVkw4YnZFYStPVGNVREhSWjcxMUtwWlV1NUdwOTErUHU5QXA0Vjg1M0J4NW9rcXZzOTljVlE9IiwiaSI6IlJ3VHhnc2NzdFRUSm1RUjYiLCJuIjoiVmF1bHQifQ==",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiSFRkc25vNW5Jd1k4eURCcjJ3TWRPR1pra2p3VExjNnJVRDF6bVlXR2V1eFJTajU3QkY4TENLRlNxZGpWOU93RytJMHU4QzhKejI3ZGIzaWdjaFJ4UWY2V3ErSEh5SU1TYzNWb1hJM1QiLCJpIjoiT0g0UmlkRlZFemsydm1DZCIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiL1NDUFpGMitnYVk1TGs4Uzl3OE96dnJyV09rNG1LVTB3bXVNSnIyOUh2djcyK1R4UXNydXVtN0ZYWXc5cS9pd3R4Q0NKZjU1RklnWXZxdzBwWUp0azRqSkpSbmpTZ1ZZemliVEkyZjUzbEk9IiwiaSI6ImpiZG56M2s4dUJBaEZHZEoiLCJuIjoiVmlraSJ9",
+    "fpkg_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiMjFHMnpLSWNmVi9wOEZHV0NDeVBJa21aVU9PUkJYdjVWaFd5bWhjQ1VNZUs5S05ueU5OSHVxZXpJdVRodU9xNHovaDVxQTlrWTdGcm9VNzh5a2MyY2h0MmovRXFsczBJRldTVk10U3RKTDQ9IiwiaSI6InluTWY5M09rVTlwdzN3WmgiLCJuIjoiRmlsZUsifQ==",
+    "fpkg_vault": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiYnp6QUJhRlJZZVA1WWhJTWxPQiszd3dieDdBUEFXQXM5K01zaldhSG9SSGhuUVZBSFJOd2lSa1RtWWROc1JQNHpSU25MaUFCM2UxTjBqU3hqK1RESUVzVW5KalJBTGdKMFBSdENFcnkrVkk9IiwiaSI6IlJNR0ZabnQ5MUdXOXBNcTAiLCJuIjoiVmF1bHQifQ==",
+	"credits_files": "Rapunzel",
+    "credits_backport": "DecKerr97 GUI",
+    "how_to_play": "FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 9.xx, separated BackPorts Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+	"apr_emu": "on",
+	"fpkg_size": "2GB",
+    "size": "2GB"
+  },
+  {
+    "title": "MONSTER HIGH Skulltimate Secrets",
+    "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/MONSTER_HIGH_Skulltimate_Secrets.avif",
+    "tags": [
+      "PPSA18092",
+      "v01.000.001",
+      "USA",
+      "4.xx BackPort"
+    ],
+    "dump_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiTTFzMjY4Q21CajIwbWg3QXJYeVBRZCtMenJwbGNHM1FVUEx1K2xNU0FLdlpjc09xT1MyM2Q0alJScUtQYm5hdDl0aHFVSzBUYzVFb2IxQVFxNjNwM2xWbjd0U3FaZ3dBcEc2eHpjdlciLCJpIjoiL0xNUHJBbWlFaTFhemVLWCIsIm4iOiJBa2lhIn0=",
+    "dump_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiVWhoaHdUSGZMbVhhbVYrVzdLTlpON3ltZERXVWdFU2NsWWRzQnNhclYyRFFJZDV2SjJOajlGcm0xdlV6NFF6MnFyNmJEb05ic2s2aWRvNjdNSGNTWlg1TE5tYkRQN3hGeGpucjVldW5vckE9IiwiaSI6ImN4ZGRJekFiQTdLb2pwR1EiLCJuIjoiVmlraSJ9",
+    "dump_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiUnpOUC9Yb1I4OTlPU3FjWnBmY3lRb0RISFZPUUJ5cEFaSFVVSnFIUzM1ZXB6U0ZvQk9WYkEvdXFUSEVnQVl0bU1Da1pOYUVJVVd4VzhuQ1FISWlYVVJQZ1g0ODRVNXdNc3VtL1ducUFXRDg9IiwiaSI6ImVDais4V2xicWVXTEhqNVoiLCJuIjoiRmlsZUsifQ==",
+    "dump_vault": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoidDhWSTRYUEJJdi9kYXBoZEN2dld3U3l3M1RwMFIwTUhwYllZT29nWFZuMXFhcUt6THB2Z2RIdE11N0VORTZHMEI2a3ViUWF2ZFJOcVpyZjI1c1JOeHJrc3UxdUFad1Y1MHJBSHpiZWZtb0k9IiwiaSI6InNtdDJ0dmJ2VUdPbUJhLzMiLCJuIjoiVmF1bHQifQ==",
+    "fpkg_akia": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiMnBDQ0pSTTV6ZlpPeVcvNXRYcHcwSGt5eFVDZTgwbTgyNkNTckRpMko5UmR1bWpmMXFHOHQzUkRTRUNaMGxqS1N3MWoyY1pmVDBiTmIxcTdaOWs5QnZmUi85QjhzYTl3M2pQNFF3YU8iLCJpIjoiQjhqd3VtSkd0L045NlNpNiIsIm4iOiJBa2lhIn0=",
+    "fpkg_viki": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiU0ZUaHpkMVZRRlJGV055cEFMTnNWUFhNRzFKQUJTeTFDdWxqLzdBYXkyRGZUZ2o1YWE1R0FCTVNFUGw5clA4NWp0Y2tZdzJ3WGgzVWpSb0pvVlFCVU5oUlJsdittUmNZdGtmU2d1WE81YTg9IiwiaSI6IlhWM0UrRVNFQVU5UGNhMDEiLCJuIjoiVmlraSJ9",
+    "fpkg_filek": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiUHR5K2RFMGdsaUZaeFRRUU92VjZYSHpoc2tFdTJCNmlmREdrZE1qbmVmck1pNkdkSlpSOWRobWoyRk1MaWJ4QmZCaUtmYVAvczB1S0E5RDJyeVpnQ0QxL2RkWnNGbklyVS8yTFJhOW9Iazg9IiwiaSI6InY1eTlwVXdWeEh0WjdKVUIiLCJuIjoiRmlsZUsifQ==",
+    "fpkg_vault": "https://pippo26442999.github.io/library-decrypt/decrypt-public.html#eyJ2IjoiMC4wLjEiLCJlIjoiNGZzR0pHVDF2RW1Zc0ZnZWQ1SDNuSHFIYy9ucldPSE1Sd2YyMnVlRWd6dUo3a3JxZSsyN2ZyTnQzZ0FnOEtRYSt3V2Y1UXM5VDlVSENJZnhZWU5Xb2MyL21vMzdKMTE3VkhjVXdIYThHdVU9IiwiaSI6IkdjZFhtYkt0QkdzWmpxSnciLCJuIjoiVmF1bHQifQ==",
+	"credits_files": "Rapunzel",
+    "credits_backport": "DecKerr97 GUI",
+    "how_to_play": "FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 9.xx, separated BackPorts Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+	"apr_emu": "on",
+	"fpkg_size": "2GB",
+    "size": "3GB"
+  },
+  {
     "title": "Duskfade",
     "image": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Duskfade.avif",
     "tags": [
